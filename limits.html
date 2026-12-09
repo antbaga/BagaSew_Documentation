@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://antbaga.github.io/BagaSew_Documentation/limits.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Limits - BagaSew</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Limits";
+        var mkdocs_page_input_path = "limits.md";
+        var mkdocs_page_url = "/BagaSew_Documentation/limits.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BagaSew
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Start here</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="avatar.html">Avatar & garments</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit-cloth.html">Edit Cloth</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="draw.html">Draw pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit.html">Shape pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sew.html">Sew & trims</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="simulation.html">Simulation & fabrics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="fit-map.html">Fit map</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern.html">Cutting layout & export</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sizes-prints.html">Sizes & prints</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="inflatables.html">Inflatables & sails</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="shortcuts.html">Shortcuts</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Limits</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#simulation">Simulation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pattern">Pattern</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fabrics">Fabrics</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#inflatables">Inflatables</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">BagaSew</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Limits</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/antbaga/BagaSew_Documentation/edit/main/docs/limits.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="limits">Limits</h1>
+<p>BagaSew is an early version. These are the known limits.</p>
+<h2 id="simulation">Simulation</h2>
+<ul>
+<li>The drape is a preview, not a fit study. Loose woven cloth is not reliable with this solver.</li>
+<li>Cloth-on-cloth contact is off by default. When on, it can crumple where many seams meet at one point.</li>
+<li>A piece too small to close around the body pierces it or makes the solver unstable; the cloth is then put back. One single piece cannot go all the way around the body.</li>
+<li>A piece that nothing holds (not sewn, or sewn only to pieces that slide off) falls under Play. It is put back where it was and stays still, with a note in the panel.</li>
+<li>Layers order pieces (a pocket over a front) but are not a full cloth-on-cloth collision.</li>
+</ul>
+<h2 id="pattern">Pattern</h2>
+<ul>
+<li>Flattening a strongly curved shape in a single piece can leave a spike in the outline at a notch tip. Cut such shapes into gores.</li>
+<li>Non-developable pieces on stiff fabric converge slowly; very noisy surfaces may keep a few flipped triangles.</li>
+<li>No facings. The dart mouth is bridged straight (no folded dart cap).</li>
+<li>Grading is proportional (one width and one length step for the whole garment), not per-point grade rules.</li>
+</ul>
+<h2 id="fabrics">Fabrics</h2>
+<p>The fabric values are typical values for each class of cloth, not measurements of a specific bolt. For a cloth you have at hand, measure it and use <strong>My fabric</strong>.</p>
+<h2 id="inflatables">Inflatables</h2>
+<p>See <a href="inflatables.html#limits">Inflatables &amp; sails</a>.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="shortcuts.html" class="btn btn-neutral float-left" title="Shortcuts"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/antbaga/BagaSew_Documentation" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="shortcuts.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

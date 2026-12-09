@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="Documentation for BagaSew, a Blender add-on to draw, sew and simulate sewing patterns." /><link rel="canonical" href="https://antbaga.github.io/BagaSew_Documentation/index.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>BagaSew</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Start here";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = "/BagaSew_Documentation/index.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BagaSew
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Start here</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#install">Install</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#simulation-libraries">Simulation libraries</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#your-first-garment">Your first garment</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#what-bagasew-does-not-touch">What BagaSew does not touch</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pages">Pages</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="avatar.html">Avatar & garments</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit-cloth.html">Edit Cloth</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="draw.html">Draw pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit.html">Shape pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sew.html">Sew & trims</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="simulation.html">Simulation & fabrics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="fit-map.html">Fit map</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern.html">Cutting layout & export</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sizes-prints.html">Sizes & prints</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="inflatables.html">Inflatables & sails</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="shortcuts.html">Shortcuts</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="limits.html">Limits</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">BagaSew</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Start here</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/antbaga/BagaSew_Documentation/edit/main/docs/index.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="bagasew">BagaSew</h1>
+<p>Draw the pieces of a garment straight on a 3D body, sew their edges together, press Play and watch the cloth settle. Every piece also lies flat on a table in the UV Editor, and that flat shape is the sewing pattern you print.</p>
+<p><strong>0.1 · early version · Blender 4.2+ (developed on Blender 5.3)</strong></p>
+<figure class="still">
+  <img src="assets/img/garments.png" alt="The five basic garments drafted on the avatar, before and after the simulation." loading="lazy">
+  <figcaption>The five basic garments, drafted to the avatar (top) and after Play (bottom).</figcaption>
+</figure>
+
+<h2 id="install">Install</h2>
+<p>BagaSew is a Blender extension.</p>
+<ol>
+<li>Drag the BagaSew <strong>ZIP</strong> from your file browser into Blender and confirm. You can also use <strong>Edit &gt; Preferences &gt; Get Extensions &gt; menu (top right) &gt; Install from Disk…</strong>. Do not unzip the file.</li>
+<li>Enable <strong>BagaSew</strong> if Blender asks.</li>
+<li>Open the 3D Viewport sidebar with <strong>N</strong> and pick the <strong>BagaSew</strong> tab.</li>
+</ol>
+<h3 id="simulation-libraries">Simulation libraries</h3>
+<p>The cloth simulation runs on NVIDIA Warp and Newton. They are too large to ship in the ZIP (about 430 MB), so the panel offers to download them:</p>
+<ol>
+<li>In <strong>Edit &gt; Preferences &gt; System</strong>, allow <strong>Online Access</strong>.</li>
+<li>In the BagaSew panel, click <strong>Install Simulation Libraries</strong>. The panel shows the progress; the libraries go into the add-on's own user folder.</li>
+</ol>
+<p>Until the libraries are installed, the panel says <em>Needs NVIDIA Warp + Newton</em>. Drawing, sewing and exporting patterns work without them; Play needs them.</p>
+<h2 id="your-first-garment">Your first garment</h2>
+<ol>
+<li>Select the mesh to dress. No mesh? Click <strong>Woman</strong> or <strong>Man</strong> in the panel to add an <a href="avatar.html">avatar</a>.</li>
+<li>Optional: click <strong>BagaSew Workspace</strong>. It gives you a 3D view on the left and a UV Editor on the right. The UV Editor is the table where the flat pieces lie (1 unit = 1 m).</li>
+<li>Pick a <strong>Fabric</strong>, then click <strong>Add Cloth</strong>. This starts <a href="edit-cloth.html">Edit Cloth</a>, the editing mode, with its toolbar on the left of the view.</li>
+<li>With <strong>Draw Piece</strong> (D), click points on the body and double-click to close the outline. Draw a second piece next to the first one.</li>
+<li>With <strong>Sew</strong> (S), click an edge of the first piece, then the matching edge of the second.</li>
+<li>Press <strong>Space</strong> (or the Play button at the bottom of the view). The seam pulls together and the cloth settles on the body.</li>
+<li>When the shape is right, export the pattern from the <strong>Pattern</strong> box in the UV Editor's sidebar (<a href="pattern.html">Cutting layout &amp; export</a>).</li>
+</ol>
+<figure class="demo">
+  <img class="film" src="assets/gifs/draw.gif" alt="Click points on the body, double-click to close the piece." loading="lazy" width="480">
+  <figcaption>Draw Piece: click points on the body, double-click to close the piece.</figcaption>
+</figure>
+
+<figure class="demo">
+  <img class="film" src="assets/gifs/sew.gif" alt="Click an edge, then its pair." loading="lazy" width="480">
+  <figcaption>Sew: click an edge, then its pair.</figcaption>
+</figure>
+
+<figure class="demo">
+  <img src="assets/gifs/garment-dress.gif" alt="A dress drafted to the avatar, then Play." loading="lazy" width="560">
+  <figcaption>A dress drafted to the avatar, then Play.</figcaption>
+</figure>
+
+<p>Faster still: on an avatar, the <strong>Garments</strong> box drafts a T-shirt, skirt, trousers, dress or hoodie to the avatar's measurements in one click (<a href="avatar.html">Avatar &amp; garments</a>).</p>
+<h2 id="what-bagasew-does-not-touch">What BagaSew does not touch</h2>
+<p>The body mesh is never modified. Pieces are new mesh objects in the <em>BagaSew Cloth</em> collection. Every action inside Edit Cloth can be undone with <strong>Ctrl+Z</strong>.</p>
+<h2 id="pages">Pages</h2>
+<p><a href="avatar.html">Avatar &amp; garments</a> · <a href="edit-cloth.html">Edit Cloth</a> · <a href="draw.html">Draw pieces</a> · <a href="edit.html">Shape pieces</a> · <a href="sew.html">Sew &amp; trims</a> · <a href="simulation.html">Simulation &amp; fabrics</a> · <a href="fit-map.html">Fit map</a> · <a href="pattern.html">Cutting layout &amp; export</a> · <a href="sizes-prints.html">Sizes &amp; prints</a> · <a href="inflatables.html">Inflatables &amp; sails</a> · <a href="shortcuts.html">Shortcuts</a> · <a href="limits.html">Limits</a></p>
+<p>Each tool page has short films of the tool in use. They are the same films BagaSew plays when the mouse rests on a tool of the toolbar.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="avatar.html" class="btn btn-neutral float-right" title="Avatar & garments">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/antbaga/BagaSew_Documentation" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+    
+      <span><a href="avatar.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-09 09:03:42.628760+00:00
+-->
