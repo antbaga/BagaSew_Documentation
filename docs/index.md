@@ -28,7 +28,7 @@ Until the libraries are installed, the panel says *Needs NVIDIA Warp + Newton*. 
 
 ## Your first garment
 
-1. Select the mesh to dress. No mesh? Click **Woman** or **Man** in the panel to add an [avatar](avatar.md).
+1. Select the mesh to dress (for a character in several meshes, select them all: see [Your own character](character.md)). No mesh? Click **Woman** or **Man** in the panel to add an [avatar](avatar.md).
 2. Optional: click **BagaSew Workspace**. It gives you a 3D view on the left and a UV Editor on the right. The UV Editor is the table where the flat pieces lie (1 unit = 1 m).
 3. Pick a **Fabric**, then click **Add Cloth**. This starts [Edit Cloth](edit-cloth.md), the editing mode, with its toolbar on the left of the view.
 4. With **Draw Piece** (D), click points on the body and double-click to close the outline. Draw a second piece next to the first one.
@@ -51,7 +51,7 @@ Until the libraries are installed, the panel says *Needs NVIDIA Warp + Newton*. 
   <figcaption>A dress drafted to the avatar, then Play.</figcaption>
 </figure>
 
-Faster still: on an avatar, the **Garments** box drafts a T-shirt, skirt, trousers, dress or hoodie to the avatar's measurements in one click ([Avatar & garments](avatar.md)).
+Faster still: the **Garments** box drafts a T-shirt, skirt, trousers, dress or hoodie to the body's measurements in one click, on the avatar ([Avatar & garments](avatar.md)) or on [your own character](character.md).
 
 ## What BagaSew does not touch
 
@@ -59,6 +59,6 @@ The body mesh is never modified. Pieces are new mesh objects in the *BagaSew Clo
 
 ## Pages
 
-[Avatar & garments](avatar.md) · [Edit Cloth](edit-cloth.md) · [Draw pieces](draw.md) · [Shape pieces](edit.md) · [Sew & trims](sew.md) · [Simulation & fabrics](simulation.md) · [Fit map](fit-map.md) · [Cutting layout & export](pattern.md) · [Sizes & prints](sizes-prints.md) · [Inflatables & sails](inflatables.md) · [Shortcuts](shortcuts.md) · [Limits](limits.md)
+[Avatar & garments](avatar.md) · [Your own character](character.md) · [Edit Cloth](edit-cloth.md) · [Draw pieces](draw.md) · [Shape pieces](edit.md) · [Sew & trims](sew.md) · [Simulation & fabrics](simulation.md) · [Fit map](fit-map.md) · [Cutting layout & export](pattern.md) · [Sizes & prints](sizes-prints.md) · [Inflatables & sails](inflatables.md) · [Shortcuts](shortcuts.md) · [Limits](limits.md)
 
 Each tool page has short films of the tool in use. They are the same films BagaSew plays when the mouse rests on a tool of the toolbar.

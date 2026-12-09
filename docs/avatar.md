@@ -10,11 +10,11 @@ With nothing to dress, the panel offers **Woman** and **Man**. The avatar is add
 </figure>
 
 <figure class="demo">
-  <img src="assets/gifs/avatar.gif" alt="Height, weight, arm pose and gender changed in the Avatar box." loading="lazy" width="560">
-  <figcaption>Height, weight, arm pose and gender changed in the Avatar box.</figcaption>
+  <img src="assets/gifs/avatar.gif" alt="Height, weight, arm pose and gender changed in the Body box." loading="lazy" width="560">
+  <figcaption>Height, weight, arm pose and gender changed in the Body box.</figcaption>
 </figure>
 
-The **Avatar** box of the panel sets the body by its measurements:
+The **Body** box of the panel sets the avatar by its measurements:
 
 | Setting | What it does |
 | --- | --- |
@@ -34,7 +34,7 @@ The mesh, its shapes and its skin weights come from MakeHuman / MPFB, released a
 
 ## Garments
 
-With an avatar as the body, the **Garments** box drafts a basic garment in one click:
+The **Garments** box drafts a basic garment in one click, on the avatar or on [your own character](character.md):
 
 | Garment | Pieces |
 | --- | --- |
@@ -44,7 +44,7 @@ With an avatar as the body, the **Garments** box drafts a basic garment in one c
 | Dress | Sleeveless, shaped at the waist, to the knee |
 | Hoodie | Loose body, long sleeves, a hood |
 
-The garment is drafted to the avatar's measurements: widths from its girths plus ease, lengths from its body levels, sleeve caps as long as the armholes. The flat pieces are placed around the body where they belong (long sleeves rolled around the arms, the trouser crotch folded between the legs) and already sewn. Press **Play** to close the seams.
+The garment is drafted to the body's measurements: widths from its girths plus ease, lengths from its body levels, sleeve caps as long as the armholes. The flat pieces are placed around the body where they belong (long sleeves rolled around the arms, the trouser crotch folded between the legs) and already sewn. Press **Play** to close the seams.
 
 In the operator panel (bottom left, right after the click):
 

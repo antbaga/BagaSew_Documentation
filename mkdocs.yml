@@ -11,6 +11,7 @@ theme:
 nav:
   - Start here: index.md
   - Avatar & garments: avatar.md
+  - Your own character: character.md
   - Edit Cloth: edit-cloth.md
   - Draw pieces: draw.md
   - Shape pieces: edit.md
