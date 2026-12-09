@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://antbaga.github.io/BagaSew_Documentation/character.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Your own character - BagaSew</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="stylesheets/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Your own character";
+        var mkdocs_page_input_path = "character.md";
+        var mkdocs_page_url = "/BagaSew_Documentation/character.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BagaSew
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Start here</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="avatar.html">Avatar & garments</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Your own character</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#take-a-character-as-the-body">Take a character as the body</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-body-box">The Body box</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#garments-on-a-character">Garments on a character</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-cloth-rides-the-rig">The cloth rides the rig</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#limits">Limits</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit-cloth.html">Edit Cloth</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="draw.html">Draw pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="edit.html">Shape pieces</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sew.html">Sew & trims</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="simulation.html">Simulation & fabrics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="fit-map.html">Fit map</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern.html">Cutting layout & export</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="sizes-prints.html">Sizes & prints</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="inflatables.html">Inflatables & sails</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="shortcuts.html">Shortcuts</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="limits.html">Limits</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">BagaSew</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Your own character</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/antbaga/BagaSew_Documentation/edit/main/docs/character.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="your-own-character">Your own character</h1>
+<p>Any mesh can be the body: a sculpt, a stylised character, a game model. BagaSew never changes it. It reads the character as it is shown (modifiers, shape keys, the pose its armature gives it) and builds what the cloth needs next to it.</p>
+<h2 id="take-a-character-as-the-body">Take a character as the body</h2>
+<ol>
+<li>Select every mesh the character is made of: body, head, hair, anything the cloth should lie on.</li>
+<li>Open the sidebar (N) &gt; <strong>BagaSew</strong>. The panel names the meshes and the rig it found.</li>
+<li>Press <strong>Add Cloth</strong>.</li>
+</ol>
+<p>The selected meshes are taken together as one body. From there everything works as on the avatar: draw pieces on it, sew, press Play.</p>
+<p>What happens behind:</p>
+<table>
+<thead>
+<tr>
+<th>Your character</th>
+<th>What the cloth gets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Several meshes</td>
+<td>One closed skin made from all of them</td>
+</tr>
+<tr>
+<td>Holes (an open neck, eye sockets, the end of a sleeve)</td>
+<td>Filled for the cloth. The open side of a dome or a sail is left open</td>
+</tr>
+<tr>
+<td>A heavy sculpt</td>
+<td>A light, clean skin made from it for the simulation</td>
+</tr>
+<tr>
+<td>One light closed mesh</td>
+<td>Used as it is</td>
+</tr>
+</tbody>
+</table>
+<p>To change what the body is made of later, select the meshes and click the arrow button next to the body name in the <strong>Body</strong> box.</p>
+<h2 id="the-body-box">The Body box</h2>
+<p>For a character, the <strong>Body</strong> box shows how it was read:</p>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Height</td>
+<td>Full height of the character</td>
+</tr>
+<tr>
+<td>Bust / Waist / Hips</td>
+<td>Girths as a tape measure reads them, measured on the mesh</td>
+</tr>
+<tr>
+<td>Joints from <em>rig name</em></td>
+<td>The joints were read on the armature</td>
+</tr>
+<tr>
+<td>Joints found on the shape</td>
+<td>No usable armature: the joints were found on the mesh itself</td>
+</tr>
+<tr>
+<td>Rest Pose / Posed</td>
+<td>Shows the character in the rest position of its armature, or in its pose (this is the armature's own Rest Position switch)</td>
+</tr>
+<tr>
+<td>Cloth Follows the Body</td>
+<td>On by default, see below</td>
+</tr>
+</tbody>
+</table>
+<p>The armature is read by the names of its bones. Rigify, Mixamo, Unreal, MakeHuman / MPFB, VRM, Daz and Character Creator names are recognised. Without an armature, or with bones named another way, the joints are found on the shape of the mesh. For that the character has to stand upright in an A or a T pose, arms away from the body.</p>
+<h2 id="garments-on-a-character">Garments on a character</h2>
+<p>Once the character is read, the <strong>Garments</strong> box drafts the basic garments on it exactly as on the avatar: T-shirt, skirt, trousers, dress, hoodie, cut to its own measurements.</p>
+<figure class="demo">
+  <img src="assets/gifs/character-garments.gif" alt="A rigged character made of two meshes gets a T-shirt and trousers, then Play closes the seams." loading="lazy" width="560">
+  <figcaption>A rigged character in two meshes (body and head): T-shirt and trousers drafted to it, then Play.</figcaption>
+</figure>
+
+<ul>
+<li>Draft in the rest pose (A or T pose). With the arms along the body the garments are not drafted: click <strong>Rest Pose</strong> first.</li>
+<li>A character that is turned, or much smaller or larger than a person, gets its garments where it stands and at its size.</li>
+<li>The drafted pieces are ordinary pieces: every tool edits them.</li>
+</ul>
+<h2 id="the-cloth-rides-the-rig">The cloth rides the rig</h2>
+<p>When the body moves but keeps the same vertices, the cloth goes along with the skin under it. That covers a pose of the armature, a frame of an animation, a shape key, and the measurements of the avatar.</p>
+<figure class="demo">
+  <img src="assets/gifs/character-rig.gif" alt="The armature is posed and the garment follows, then comes back with the rest pose." loading="lazy" width="560">
+  <figcaption>The armature is posed while the simulation runs: the garment follows, then comes back with the rest pose.</figcaption>
+</figure>
+
+<ul>
+<li>Every piece follows, and so do the place it was drawn at (what <strong>Reset</strong> goes back to) and its pins.</li>
+<li>Back in the first pose, the cloth is back exactly where it was.</li>
+<li>With <strong>Play</strong> on, the cloth settles again in the new pose. The simulation is not rebuilt when the pose changes.</li>
+<li>Turn <strong>Cloth Follows the Body</strong> off to move the body without the cloth.</li>
+</ul>
+<p>A typical session: fit the garment in the rest pose, then pose the character or scrub the timeline and let Play settle the cloth.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The joints found on the shape are an estimate. Very unusual proportions can fool it; an armature with standard bone names is read exactly.</li>
+<li>The basic garments are drafted for a body with two arms and two legs standing upright.</li>
+<li>When the mesh itself is edited (vertices added or removed), the cloth does not follow that change.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="avatar.html" class="btn btn-neutral float-left" title="Avatar & garments"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="edit-cloth.html" class="btn btn-neutral float-right" title="Edit Cloth">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/antbaga/BagaSew_Documentation" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="avatar.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="edit-cloth.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
