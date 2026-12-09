@@ -52,6 +52,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#the-body-box">The Body box</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#landmarks-put-a-joint-right">Landmarks: put a joint right</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#garments-on-a-character">Garments on a character</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#the-cloth-rides-the-rig">The cloth rides the rig</a>
@@ -203,6 +205,44 @@
 </tbody>
 </table>
 <p>The armature is read by the names of its bones. Rigify, Mixamo, Unreal, MakeHuman / MPFB, VRM, Daz and Character Creator names are recognised. Without an armature, or with bones named another way, the joints are found on the shape of the mesh. For that the character has to stand upright in an A or a T pose, arms away from the body.</p>
+<h2 id="landmarks-put-a-joint-right">Landmarks: put a joint right</h2>
+<p>On a stylised body (a big head, short legs, very wide shoulders) a joint or a level can be read in the wrong place. The <strong>Landmarks</strong> tool shows what was read and lets you move it. It is in the toolbar of Edit Cloth when the body is a character (key <strong>J</strong>), and the <strong>Body</strong> box has an <strong>Adjust Landmarks</strong> button that opens it.</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drag a joint</td>
+<td>It moves in the plane of the view. The same joint on the other side moves the mirror way</td>
+</tr>
+<tr>
+<td>Ctrl while dragging</td>
+<td>Only that side moves</td>
+</tr>
+<tr>
+<td>Drag a ring</td>
+<td>Moves the bust, waist or hips level up or down. The label shows the girth read there</td>
+</tr>
+<tr>
+<td>X on a joint or a ring</td>
+<td>Back to where it was found (with its twin; Ctrl+X: that one only)</td>
+</tr>
+<tr>
+<td><strong>All as Found</strong> in the bar</td>
+<td>Everything back to where it was found</td>
+</tr>
+<tr>
+<td>RMB or Esc while dragging</td>
+<td>Gives the drag up</td>
+</tr>
+</tbody>
+</table>
+<p>Joints and levels placed by hand are shown in orange, and the Body box says <em>Joints placed by hand</em>. The measures of the Body box follow at once. Garments drafted after that go by the new landmarks; garments already drafted are not redrawn.</p>
+<p>Landmarks are set for the pose the character stands in when you place them. Place them in the pose you dress it in (the rest pose).</p>
 <h2 id="garments-on-a-character">Garments on a character</h2>
 <p>Once the character is read, the <strong>Garments</strong> box drafts the basic garments on it exactly as on the avatar: T-shirt, skirt, trousers, dress, hoodie, cut to its own measurements.</p>
 <figure class="demo">
@@ -231,7 +271,7 @@
 <p>A typical session: fit the garment in the rest pose, then pose the character or scrub the timeline and let Play settle the cloth.</p>
 <h2 id="limits">Limits</h2>
 <ul>
-<li>The joints found on the shape are an estimate. Very unusual proportions can fool it; an armature with standard bone names is read exactly.</li>
+<li>The joints found on the shape are an estimate. Very unusual proportions can fool it; an armature with standard bone names is read exactly, and the Landmarks tool puts a wrong joint right.</li>
 <li>The basic garments are drafted for a body with two arms and two legs standing upright.</li>
 <li>When the mesh itself is edited (vertices added or removed), the cloth does not follow that change.</li>
 </ul>
