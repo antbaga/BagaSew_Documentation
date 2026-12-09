@@ -1,0 +1,32 @@
+site_name: BagaSew
+site_description: Documentation for BagaSew, a Blender add-on to draw, sew and simulate sewing patterns.
+site_url: https://antbaga.github.io/BagaSew_Documentation/
+repo_url: https://github.com/antbaga/BagaSew_Documentation
+edit_uri: edit/main/docs/
+docs_dir: docs
+use_directory_urls: false
+theme:
+  name: readthedocs
+  highlightjs: false
+nav:
+  - Start here: index.md
+  - Avatar & garments: avatar.md
+  - Edit Cloth: edit-cloth.md
+  - Draw pieces: draw.md
+  - Shape pieces: edit.md
+  - Sew & trims: sew.md
+  - Simulation & fabrics: simulation.md
+  - Fit map: fit-map.md
+  - Cutting layout & export: pattern.md
+  - Sizes & prints: sizes-prints.md
+  - Inflatables & sails: inflatables.md
+  - Shortcuts: shortcuts.md
+  - Limits: limits.md
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: false
+extra_css:
+  - stylesheets/extra.css
