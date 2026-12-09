@@ -36,6 +36,23 @@ For a character, the **Body** box shows how it was read:
 
 The armature is read by the names of its bones. Rigify, Mixamo, Unreal, MakeHuman / MPFB, VRM, Daz and Character Creator names are recognised. Without an armature, or with bones named another way, the joints are found on the shape of the mesh. For that the character has to stand upright in an A or a T pose, arms away from the body.
 
+## Landmarks: put a joint right
+
+On a stylised body (a big head, short legs, very wide shoulders) a joint or a level can be read in the wrong place. The **Landmarks** tool shows what was read and lets you move it. It is in the toolbar of Edit Cloth when the body is a character (key **J**), and the **Body** box has an **Adjust Landmarks** button that opens it.
+
+| Action | Result |
+| --- | --- |
+| Drag a joint | It moves in the plane of the view. The same joint on the other side moves the mirror way |
+| Ctrl while dragging | Only that side moves |
+| Drag a ring | Moves the bust, waist or hips level up or down. The label shows the girth read there |
+| X on a joint or a ring | Back to where it was found (with its twin; Ctrl+X: that one only) |
+| **All as Found** in the bar | Everything back to where it was found |
+| RMB or Esc while dragging | Gives the drag up |
+
+Joints and levels placed by hand are shown in orange, and the Body box says *Joints placed by hand*. The measures of the Body box follow at once. Garments drafted after that go by the new landmarks; garments already drafted are not redrawn.
+
+Landmarks are set for the pose the character stands in when you place them. Place them in the pose you dress it in (the rest pose).
+
 ## Garments on a character
 
 Once the character is read, the **Garments** box drafts the basic garments on it exactly as on the avatar: T-shirt, skirt, trousers, dress, hoodie, cut to its own measurements.
@@ -67,6 +84,6 @@ A typical session: fit the garment in the rest pose, then pose the character or 
 
 ## Limits
 
-- The joints found on the shape are an estimate. Very unusual proportions can fool it; an armature with standard bone names is read exactly.
+- The joints found on the shape are an estimate. Very unusual proportions can fool it; an armature with standard bone names is read exactly, and the Landmarks tool puts a wrong joint right.
 - The basic garments are drafted for a body with two arms and two legs standing upright.
 - When the mesh itself is edited (vertices added or removed), the cloth does not follow that change.

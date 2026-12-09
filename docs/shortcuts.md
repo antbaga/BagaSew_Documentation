@@ -25,6 +25,7 @@ All shortcuts work inside Edit Cloth. Navigation (orbit, pan, zoom, numpad views
 | W | [Fabric Direction](simulation.md#fabric-direction-w) | 3D, table |
 | G | [Arrange](pattern.md#arrange-g) | table |
 | R | [Delete Piece](draw.md#delete-piece-r) | 3D, table |
+| J | [Landmarks](character.md#landmarks-put-a-joint-right) (your own character only) | 3D |
 
 ## Everywhere in Edit Cloth
 
