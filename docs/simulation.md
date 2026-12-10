@@ -19,11 +19,12 @@ Play needs the simulation libraries ([Install](index.md#simulation-libraries)).
   <figcaption>Drag the cloth: it follows. Shift+click: pin. Click a pin: remove.</figcaption>
 </figure>
 
-**Pull Cloth (Q)**, 3D view only. Drag the cloth and it follows the mouse while the simulation runs (Play starts by itself).
+**Pull Cloth (Q)**, 3D view only. Drag the cloth and it follows the mouse while the simulation runs (Play starts by itself). When the mouse is over the body or over another piece, the cloth you hold slides on that surface, just above it. Hold **Ctrl** to drag freely, in a plane facing the view. Over empty space it also moves in that plane, at the depth where it left the surface.
 
 | Key or gesture | Action |
 | --- | --- |
-| Drag the cloth | Pull it |
+| Drag the cloth | Pull it, along the surface under the mouse |
+| Ctrl while dragging | Drag freely, without following the surface |
 | Shift when you let go, or Shift+click the cloth | Leave a pin: the cloth stays held there |
 | Drag a pin | Move it |
 | Click a pin | Remove it |
