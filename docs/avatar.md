@@ -43,6 +43,7 @@ The **Garments** box drafts a basic garment in one click, on the avatar or on [y
 | Trousers | Two fronts, two backs, straight legs, waist darts |
 | Dress | Sleeveless, shaped at the waist, to the knee |
 | Hoodie | Loose body, long sleeves, a hood |
+| Vest Dress | Fitted and sleeveless, princess seams, stand collar, lapels, three buttoned straps across the front, a cut-out at the waist, a flared skirt open at the front, a lacing at the back |
 
 The garment is drafted to the body's measurements: widths from its girths plus ease, lengths from its body levels, sleeve caps as long as the armholes. The flat pieces are placed around the body where they belong (long sleeves rolled around the arms, the trouser crotch folded between the legs) and already sewn. Press **Play** to close the seams.
 
@@ -82,6 +83,23 @@ The drafted pieces are ordinary pieces: every tool edits them.
 </figure>
 </div>
 
+
+### Vest Dress
+
+<figure class="still">
+  <img src="assets/img/vest-dress.png" alt="The Vest Dress over leather shorts, front, three-quarter and back." loading="lazy">
+  <figcaption>Vest Dress over shorts (Trousers with a short Length, in leather), simulated with Cloth Collision, then rendered from the production mesh.</figcaption>
+</figure>
+
+A fitted sleeveless dress with more parts than the basic garments:
+
+- **Princess seams** front and back, from the armholes to the hem; the skirt flares out from the waist at every seam.
+- A **stand collar**, cut in canvas so that it stands, with a button at each front end.
+- **Lapels** with pointed tips and a button on each, sewn along the V of the neckline and sewn onto the front along their lower edge.
+- Three **straps** cross the front from the right side to buttons on the left, each one over the one below it ([layers](sew.md#sewing-a-piece-onto-another-patch-pocket)); both ends are sewn onto the fronts. Under them, a **cut-out** at the waist, and the skirt is **open at the front**.
+- A **lacing** across the back of the waist, three eyelets a side, tied in a bow.
+
+It comes with its ten [buttons and its lacing](sew.md#trim-b). The pieces stand round the body where they go, the skirt already flared, so Play only has to close the seams. When it goes over another garment (shorts, a top), turn on [Cloth Collision](simulation.md#cloth-collision) before Play.
 
 <div class="note">Draft with the avatar's <b>Arms</b> between 30 and 60 degrees and <b>Legs</b> under 10 degrees. The drafting places the pieces for that pose.</div>
 

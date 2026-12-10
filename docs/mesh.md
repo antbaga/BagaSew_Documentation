@@ -36,6 +36,7 @@ While the mesh shows, changing a setting makes it again. **Update** makes it aga
 - **One row of quads along the outline**: a clean loop along every seam and hem, with one quad in each corner.
 - A narrow band between the two, where the few triangles are.
 - **Seams are welded**: the two edges of a seam get the same number of quads, so the garment is one mesh. A seam the simulation has not closed yet, or an open zip, keeps its two edges; the box tells you how many are still open.
+- Buttons, eyelets and laces ([Trim](sew.md#trim-b)) are in their own object, *Trims*. While the mesh shows they sit on its surface, and **Export** writes them with the mesh.
 - Fold lines and topstitches drawn with **Line** run along edges of the mesh. They are marked by the edge attributes `fold` and `topstitch`, so you can select them, crease them or lay stitches along them.
 
 ## UV maps
