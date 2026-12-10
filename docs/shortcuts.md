@@ -51,7 +51,9 @@ All shortcuts work inside Edit Cloth. Navigation (orbit, pan, zoom, numpad views
 | Arrow keys (Edit, Select) | Nudge 1 cm (Shift: 1 mm) |
 | 1 2 3 (Line) | Fold, topstitch, guide |
 | 1 2 3 4 5 6 (Trim) | Elastic, topstitch, zip, buttons, button, lacing |
-| O (Trim) | Open / close a zip, buttons or a lacing on a seam |
+| O (Trim) | Open / close a zip, buttons or a lacing on a seam; unlace / lace the lacing under the mouse |
+| Click a lacing (Trim) | Select it: its settings show in the bar |
+| Drag the pull ring (Trim) | Tighten (down) or let out (up) a lacing |
 | F | Flip a seam (Sew), put an edge on the fold (Arrange) |
 | X | Delete or remove what is under the mouse (point, seam, hole, line, trim, pin, measure) |
 | Esc | Stop Pack on Fabric; forget picked edges (Extend) |

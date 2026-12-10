@@ -48,16 +48,35 @@ Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose w
 | 3 Zip | On a sewn edge, closes its seam | |
 | 4 Buttons | A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other | Count (5 by default) |
 | 5 Button | One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff | Size (diameter, 1.8 cm by default) |
-| 6 Lacing | Click an edge, then the edge on the other side: eyelets along both, the lace crossed from one side to the other and tied in a bow at the lower end | Eyelets (on each side, 4 by default) |
+| 6 Lacing | Click an edge, then the edge on the other side: rings along both and one cord through them. The cord pulls the two edges together in the simulation | Eyelets (on each side, 4 by default), Pattern, Gap, Cord, Flat, Ends, Rings (see [Lacing](#lacing)) |
 
 - **O** over a zip, buttons or a lacing on a seam opens or closes it; an open closure leaves the seam open in the simulation. One closure per seam.
 - A zip on a seam has a **slider**, a handle drawn on the cloth and on the table. Drag it along the zip to open it as far as you like: the seam is held below the slider only, live while the simulation runs. One pull is one undo step.
-- A **lacing** between two edges sewn to each other is the closure of that seam (a lace-up opening). Between two edges that are not sewn together it is laid over the cloth, like a corset lacing across a back. Esc forgets the first edge.
+- A **lacing** between two edges sewn to each other is the closure of that seam (a lace-up opening). Between two edges that are not sewn together it pulls them towards each other, like a corset lacing across a back. Esc forgets the first edge.
 - **X** removes the trims from the edge under the mouse, or the button under it.
 - The settings in the bar keep changing the trim put on last.
-- The pattern marks every button and eyelet, and gives the length of lace to cut (the crossings, the bow and its two ends).
+- The pattern marks every button and eyelet, and gives the length of cord to cut (the runs through the rings, plus the bow, knots or cord lock).
 
 Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.
+
+### Lacing
+
+A lacing is one cord through two rows of rings. In the simulation the cord slides through the rings: it pulls the two edges together until they are as far apart as the **Gap**, and it goes slack when they are closer. It never pushes them apart.
+
+- **Select a lacing**: with the Trim tool, click its cord or one of its rings (it lights up in yellow). Its settings show in the bar and every change applies to it. A new lacing is selected as soon as it is made.
+- **Tighten it**: in the 3D view a pull ring hangs under each lacing, like the two ends of the cord. Drag it down to pull the lacing tighter, up to let it out. The label shows the gap it is laced to and the gap on the cloth right now. While the simulation plays, the cloth follows at once. One pull is one undo step. You can also type the gap in the bar.
+- **O** over a lacing unlaces it (the rings stay), **X** removes it.
+
+| Setting | What it does |
+| --- | --- |
+| Pattern | **Crossed** (corsets, boots, bodices; tied in a bow), **Ladder** (straight bars, the cord runs down under each side), **Zigzag** (one cord back and forth between rings set half a step apart: tensioners, shade sails, covers), **Spiral** (the cord wound round both edges: a sail laced to a mast, a tarp to a frame). Choosing a pattern also sets its usual rings, ends and cord, which you can change afterwards |
+| Gap | How far apart the cord holds the two edges once pulled |
+| Cord | Thickness of the cord |
+| Flat | A flat ribbon instead of a round cord |
+| Ends | **Bow**, **Knots** (a stopper knot at each end), **Cord Lock**, **Tucked** (out of sight) |
+| Rings | **Eyelets** or bigger **Grommets** |
+
+A new lacing between two edges sewn to each other is laced shut. Between two free edges it pulls them to 2 cm apart. Over edges that are sewn to other pieces (a decorative lacing across seams) it holds them where they are until you pull it.
 
 ### Buttons, eyelets and laces in 3D
 
@@ -66,4 +85,4 @@ Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror
   <figcaption>Buttons put at points of the straps and lapels, and a lacing across the back (Vest Dress, rendered in Cycles).</figcaption>
 </figure>
 
-Buttons, eyelets and laces are not only marks: the object **Trims**, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet, and the lace as a flat ribbon lying on the cloth, with its bow and two hanging ends. It follows the cloth while the simulation plays, it renders, and it is exported with the [production mesh](mesh.md), sitting on the mesh while the mesh shows. It has two materials, *BagaSew Metal* and *BagaSew Lace*: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.
+Buttons, eyelets and laces are not only marks: the object **Trims**, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the [production mesh](mesh.md), sitting on the mesh while the mesh shows. It has two materials, *BagaSew Metal* and *BagaSew Lace*: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.
