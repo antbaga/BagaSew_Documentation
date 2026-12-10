@@ -40,6 +40,11 @@ The armature is read by the names of its bones. Rigify, Mixamo, Unreal, MakeHuma
 
 On a stylised body (a big head, short legs, very wide shoulders) a joint or a level can be read in the wrong place. The **Landmarks** tool shows what was read and lets you move it. It is in the toolbar of Edit Cloth when the body is a character (key **J**), and the **Body** box has an **Adjust Landmarks** button that opens it.
 
+<figure class="demo">
+  <img src="assets/gifs/landmark.gif" alt="A shoulder joint is dragged and its twin follows, then the waist ring is dragged up." loading="lazy" width="480">
+  <figcaption>A shoulder is dragged, its twin follows. Then the waist level is moved up.</figcaption>
+</figure>
+
 | Action | Result |
 | --- | --- |
 | Drag a joint | It moves in the plane of the view. The same joint on the other side moves the mirror way |
