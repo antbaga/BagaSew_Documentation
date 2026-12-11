@@ -83,15 +83,15 @@ Drag for a piece of that size (Shift: square or circle), or click for a piece of
 
 <figure class="demo">
   <img class="film" src="assets/gifs/shape-kind-shell.gif" alt="Four clicks: the axis, where the arc starts, where it ends. A half cylinder stands round the front of the body." loading="lazy" width="480">
-  <figcaption>Shell: click the two ends of the axis (on the body: its middle), where the arc starts, where it ends.</figcaption>
+  <figcaption>Shell: click the two ends of the axis (on the body; Ctrl: off it), where the arc starts, where it ends.</figcaption>
 </figure>
 
 A part of a cylinder that stands off the body: an arch over an arm, a puffed sleeve head, a brim, a hoop. Four clicks in the 3D view:
 
-1. **The start of the axis.** A click on the body puts the point in the middle of the limb under the mouse (half way between where the ray goes into the body and where it comes out). Beside the body, the point goes on the plane facing the view.
+1. **The start of the axis**, on the surface of the body under the mouse. Hold Ctrl (or click beside the body) to put it on the plane facing the view instead.
 2. **The end of the axis**, the same way. The length shows next to the mouse.
-3. **Where the arc starts.** Its distance to the axis is the radius; a circle shows at both ends of the axis.
-4. **Where the arc ends.** The shell sweeps round the axis after the mouse, either way, up to a full turn. Shift: steps of 15°.
+3. **Where the arc starts.** The radius goes from the end of the axis to the mouse, across the axis; a circle shows at both ends of the axis.
+4. **Where the arc ends.** The shell sweeps round the axis after the mouse, along the circle at the end of the axis, either way, up to a full turn. Shift: steps of 15°.
 
 | Key or gesture | Action |
 | --- | --- |
