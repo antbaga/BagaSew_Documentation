@@ -84,6 +84,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#ease-off-the-body-tighter-looser">Ease, Off the Body, Tighter / Looser</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hold-shape">Hold Shape</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#cloth-collision">Cloth Collision</a>
     </li>
     </ul>
@@ -300,6 +302,32 @@
 <li><strong>Off the Body</strong> (Draw Piece bar): how far from the body a new piece is placed.</li>
 <li><strong>Tighter / Looser</strong>: the whole garment (Garment box) or one piece (Piece box) 2 % smaller or bigger all round.</li>
 </ul>
+<h2 id="hold-shape">Hold Shape</h2>
+<p><strong>Hold Shape</strong> (Piece box, 3D view): the piece keeps the shape it was drawn in while the cloth is simulated, like a piece that is interfaced, boned or moulded. Each point of its cloth is pulled back to where it was drawn, and that place moves with the body when the body moves (a pose, a frame of the animation). It is on for a <a href="draw.html#shell">Shell</a> and works on any piece: a collar that stands, a cuff, a brim, a basket. Other pieces can be sewn to it and hang from it.</p>
+<p><strong>Firmness</strong> sets how much the piece gives under its own weight:</p>
+<table>
+<thead>
+<tr>
+<th>Firmness</th>
+<th>The piece gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 %</td>
+<td>about 0.2 mm</td>
+</tr>
+<tr>
+<td>60 % (default)</td>
+<td>about 1.5 mm</td>
+</tr>
+<tr>
+<td>30 %</td>
+<td>about 7 mm</td>
+</tr>
+</tbody>
+</table>
+<p>What is sewn to it pulls it out of shape about as much more as it weighs more. Changing Firmness does not restart the simulation; turning Hold Shape on or off does. Ctrl+Z keeps it, and pieces cut from a piece that holds its shape hold theirs too.</p>
 <h2 id="cloth-collision">Cloth Collision</h2>
 <p><strong>Cloth Collision</strong> (Garment box, off by default): the cloth does not go through itself, so folds and layers lie on each other. The simulation runs about half as slow again.</p>
               
