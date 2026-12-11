@@ -98,6 +98,8 @@
         <ul>
     <li class="toctree-l3"><a class="reference internal" href="#fine-settle">Fine Settle</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#studio-light">Studio Light</a>
+    </li>
         </ul>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#good-to-know">Good to know</a>
@@ -309,6 +311,19 @@
 <p>The mesh gets a <em>Subdivision</em> and a <em>Displace</em> modifier (the relief of seams and hems, image <em>BagaSew Relief</em>) before its thickness, and the fabric material reads a finer image, <em>BagaSew Detail</em>, for the stitches. Both images are packed in the .blend. They are made again only when the pattern, the seams or the trims change. <strong>Export</strong> writes the mesh without them.</p>
 <h3 id="fine-settle">Fine Settle</h3>
 <p><strong>Fine Settle</strong> (under Final Look) simulates the cloth again with smaller triangles, then shows the Final Look. Smaller triangles bend like the real fabric, so the folds and wrinkles come out finer. The cloth keeps its place; it runs 90 frames, and the status line shows how far it is. <strong>Particle Distance</strong> goes down to 10 mm (Medium) or 7 mm (High) and stays there: set it back for fast editing. The difference is clear on soft fabrics and small on stiff ones (a wool coating).</p>
+<h3 id="studio-light">Studio Light</h3>
+<figure class="still">
+  <img src="assets/img/studio-lights.png" alt="The ten studio lights, each on a draped satin with a mirror ball showing where the lights are." loading="lazy">
+  <figcaption>The ten studio lights. The mirror ball shows where the lights are.</figcaption>
+</figure>
+
+<p><strong>Studio Light</strong> (Display box) lights the scene with a real photo studio: click the picture to pick one of ten. They are HDRIs from <a href="https://polyhaven.com">Poly Haven</a> (CC0), shipped with the add-on, so they work offline.</p>
+<ul>
+<li>Picking one makes the World <em>BagaSew Studio</em> the scene's World. Your own World is kept: <strong>Own World</strong> gives it back.</li>
+<li><strong>Material Preview</strong> and <strong>Rendered</strong> then use the scene's World instead of Blender's studio lights (the <em>World</em> option of the shading popover is turned on for you). Solid shading does not show it.</li>
+<li><strong>Strength</strong> sets how bright it is, <strong>Turn</strong> turns the studio around the garment.</li>
+<li>Nothing in your scene is changed but the World. The images are 2K.</li>
+</ul>
 <h2 id="good-to-know">Good to know</h2>
 <ul>
 <li>The mesh keeps 3 mm off the body: points that are in the body are lifted off it, by 8 mm at most. Where the cloth is deeper in the body than that, or squeezed under an arm, fix it on the cloth (more ease, a few more seconds of Play) and click <strong>Update</strong>.</li>
