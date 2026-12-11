@@ -17,7 +17,8 @@ The mesh is a new object in the **BagaSew Mesh** collection. It shows in place o
 | Setting | What it does |
 | --- | --- |
 | Quad Size | Size of the quads. Smaller: a denser mesh |
-| Thickness | A Solidify modifier that grows outwards from the body. 0: a single sheet |
+| From Fabric | Each piece as thick as its fabric (on by default): about 0.2 mm for a satin, 0.75 mm for a denim, 2.4 mm for a wool coating. A hem or a binding makes its edge thicker |
+| Thickness | With From Fabric off: one thickness for the whole garment, a Solidify modifier that grows outwards from the body. 0: a single sheet |
 | High-Poly for Baking | Adds a second, smooth and dense object: `<name>_high` next to `<name>_low` |
 | Subdivisions | Levels of the Subdivision modifier of the high-poly |
 
@@ -36,8 +37,8 @@ While the mesh shows, changing a setting makes it again. **Update** makes it aga
 - **One row of quads along the outline**: a clean loop along every seam and hem, with one quad in each corner.
 - A narrow band between the two, where the few triangles are.
 - **Seams are welded**: the two edges of a seam get the same number of quads, so the garment is one mesh. A seam the simulation has not closed yet, or an open zip, keeps its two edges; the box tells you how many are still open.
-- Buttons, eyelets and laces ([Trim](sew.md#trim-b)) are in their own object, *Trims*. While the mesh shows they sit on its surface, and **Export** writes them with the mesh.
-- Fold lines and topstitches drawn with **Line** run along edges of the mesh. They are marked by the edge attributes `fold` and `topstitch`, so you can select them, crease them or lay stitches along them.
+- Buttons, eyelets, laces, zips and the threads of the stitches ([Trim](sew.md#trim-b)) are in their own object, *Trims*. While the mesh shows they sit on its surface, and **Export** writes them with the mesh.
+- Fold lines and topstitches drawn with **Line** run along edges of the mesh. They are marked by the edge attributes `fold` and `topstitch`, so you can select them or lay stitches along them. Fold lines are already creased.
 
 ## UV maps
 
@@ -74,6 +75,40 @@ You can make the mesh on a posed character: it is taken back to the rest pose of
 | USD (.usdc) | Pipelines built on USD |
 
 The mesh is a normal Blender object, so you can also export it with Blender's own exporters.
+
+## Final Look and details
+
+<figure class="still">
+  <img src="assets/img/details-before-after.png" alt="The Vest Dress before and after: seams, topstitches, hems, bindings, piping and a zip." loading="lazy">
+  <figcaption>Top: the Final Look without details. Bottom: with its details (High).</figcaption>
+</figure>
+
+**Final Look** (Display box) shows the garment as this mesh, with its fabrics and its trims. **Quality** sets how much detail it gets:
+
+| Quality | What shows |
+| --- | --- |
+| Draft | The mesh and its thickness only. Fast |
+| Medium | The details below, a stitch about 3 mm long |
+| High | Finer details, rounder threads and hardware |
+
+The details are made from the flat pattern, so they sit exactly where the pattern says:
+
+- **Seams**: the seam line, a slight groove, the allowances pressed under the cloth, a little puckering along the stitches. Each [seam finish](sew.md#seam-finish) has its own look.
+- **Stitches**: every topstitch, hem stitch and stitch line is a row of real threads in the *Trims* object, sunk into small holes in the cloth.
+- **Hems, bindings, piping** ([Trim](sew.md#trim-b)): the turned edge, its band and its stitch; the strip over the edge; the covered cord.
+- **Zips**: two rows of metal teeth hooked into each other, the tape, the slider where you left it, its pull, the stops.
+
+<figure class="still">
+  <img src="assets/img/zip.png" alt="A metal zip on the fly of the shorts, its slider and pull." loading="lazy" width="480">
+  <figcaption>A zip in the Final Look (High).</figcaption>
+</figure>
+- **Fold lines**: a sharp crease.
+
+The mesh gets a *Subdivision* and a *Displace* modifier (the relief of seams and hems, image *BagaSew Relief*) before its thickness, and the fabric material reads a finer image, *BagaSew Detail*, for the stitches. Both images are packed in the .blend. They are made again only when the pattern, the seams or the trims change. **Export** writes the mesh without them.
+
+### Fine Settle
+
+**Fine Settle** (under Final Look) simulates the cloth again with smaller triangles, then shows the Final Look. Smaller triangles bend like the real fabric, so the folds and wrinkles come out finer. The cloth keeps its place; it runs 90 frames, and the status line shows how far it is. **Particle Distance** goes down to 10 mm (Medium) or 7 mm (High) and stays there: set it back for fast editing. The difference is clear on soft fabrics and small on stiff ones (a wool coating).
 
 ## Good to know
 

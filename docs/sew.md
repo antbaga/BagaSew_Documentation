@@ -29,6 +29,20 @@ Click an edge, then the edge it is sewn to, in the 3D view or on the table. Sewn
 
 Two edges of different lengths can be sewn on purpose: the longer one is gathered by the simulation, and the pattern says "GATHER to" with the target length.
 
+### Seam finish
+
+How a seam is finished shows in the [Final Look](mesh.md#final-look-and-details). Pick it in the second row of the bar before you sew, or select a seam with **Select** and change it there:
+
+| Finish | What shows |
+| --- | --- |
+| Plain | The seam line, a slight groove, the allowances pressed open under it |
+| Topstitched | One row of stitches beside the seam, on one side (**Stitch**: its distance from the seam, 6 mm by default) |
+| Flat-felled | Two rows of stitches on one side, the allowances folded under them (jeans, shirts) |
+| French | A clean, narrow seam with no stitches showing |
+| Piped | A covered cord standing out of the seam |
+
+**Other Side** (Select) shows the finish on the other piece of the seam.
+
 ### Sewing a piece onto another (patch pocket)
 
 Every piece has a **Layer** (Piece box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.
@@ -44,16 +58,19 @@ This is an ordering of layers, not a full cloth-on-cloth collision (see [Cloth C
   <figcaption>1 elastic, 2 topstitch, 3 zip, 4 buttons, then click an edge. Drag the zip slider to open it. 5 (button) and 6 (lacing) are below.</figcaption>
 </figure>
 
-Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose which:
+Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose which:
 
 | Trim | Effect | Setting |
 | --- | --- | --- |
 | 1 Elastic | The cloth gathers along the edge to the length of the elastic, in the simulation too. The pattern gives the length to cut the elastic | Elastic Length (70 % of the edge by default) |
 | 2 Topstitch | A visible line of stitches near the edge | From the Edge (6 mm by default) |
-| 3 Zip | On a sewn edge, closes its seam | |
+| 3 Zip | On a sewn edge, closes its seam. In the Final Look: metal teeth, tape, slider and pull | |
 | 4 Buttons | A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other. With **Fastens** on, click the edge with the buttonholes next (see [Buttons that fasten](#buttons-that-fasten)) | Count (5 by default), Fastens |
 | 5 Button | One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff. With **Fastens** on, click where its buttonhole goes next | Size (diameter, 1.8 cm by default), Fastens |
 | 6 Lacing | Click an edge, then the edge on the other side: rings along both and one cord through them. The cord pulls the two edges together in the simulation | Eyelets (on each side, 4 by default), Pattern, Gap, Cord, Flat, Ends, Rings (see [Lacing](#lacing)) |
+| 7 Hem | A free edge turned under and stitched. The edge is thicker in the Final Look | Width (2.5 cm by default), Turned Twice (the raw edge hidden), Stitch (distance of its row from the edge, 0: a blind hem) |
+| 8 Binding | A strip of cloth folded over a free edge, stitched through | Width (8 mm by default) |
+| 9 Piping | A covered cord along a free edge, or in the seam when the edge is sewn | Cord (diameter, 3 mm by default) |
 
 <figure class="demo">
   <img class="film" src="assets/gifs/trim-kind-elastic.gif" alt="Click an edge: it gathers on Play." loading="lazy" width="480">
@@ -73,6 +90,8 @@ Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose w
 - The pattern marks every button and eyelet, and gives the length of cord to cut (the runs through the rings, plus the bow, knots or cord lock).
 
 Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.
+
+An edge takes one finish: a hem, a binding or a piping. A hem or a binding goes on a free edge only; on a seam, use a [seam finish](#seam-finish). A seam takes one piping.
 
 ### Buttons that fasten
 
@@ -122,4 +141,4 @@ A new lacing between two edges sewn to each other is laced shut. Between two fre
   <figcaption>Buttons put at points of the straps and lapels, and a lacing across the back (Vest Dress, rendered in Cycles).</figcaption>
 </figure>
 
-Buttons, eyelets and laces are not only marks: the object **Trims**, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the [production mesh](mesh.md), sitting on the mesh while the mesh shows. It has two materials, *BagaSew Metal* and *BagaSew Lace*: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.
+Buttons, eyelets and laces are not only marks: the object **Trims**, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the [production mesh](mesh.md), sitting on the mesh while the mesh shows. It has the materials *BagaSew Metal*, *BagaSew Lace* and *BagaSew Thread* (the stitches of the Final Look, tinted from the fabric), and *BagaSew Zip* when there is a zip: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.
