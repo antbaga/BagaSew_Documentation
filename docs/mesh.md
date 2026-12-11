@@ -111,6 +111,20 @@ The mesh gets a *Subdivision* and a *Displace* modifier (the relief of seams and
 
 **Fine Settle** (under Final Look) simulates the cloth again with smaller triangles, then shows the Final Look. Smaller triangles bend like the real fabric, so the folds and wrinkles come out finer. The cloth keeps its place; it runs 90 frames, and the status line shows how far it is. **Particle Distance** goes down to 10 mm (Medium) or 7 mm (High) and stays there: set it back for fast editing. The difference is clear on soft fabrics and small on stiff ones (a wool coating).
 
+### Studio Light
+
+<figure class="still">
+  <img src="assets/img/studio-lights.png" alt="The ten studio lights, each on a draped satin with a mirror ball showing where the lights are." loading="lazy">
+  <figcaption>The ten studio lights. The mirror ball shows where the lights are.</figcaption>
+</figure>
+
+**Studio Light** (Display box) lights the scene with a real photo studio: click the picture to pick one of ten. They are HDRIs from [Poly Haven](https://polyhaven.com) (CC0), shipped with the add-on, so they work offline.
+
+- Picking one makes the World *BagaSew Studio* the scene's World. Your own World is kept: **Own World** gives it back.
+- **Material Preview** and **Rendered** then use the scene's World instead of Blender's studio lights (the *World* option of the shading popover is turned on for you). Solid shading does not show it.
+- **Strength** sets how bright it is, **Turn** turns the studio around the garment.
+- Nothing in your scene is changed but the World. The images are 2K.
+
 ## Good to know
 
 - The mesh keeps 3 mm off the body: points that are in the body are lifted off it, by 8 mm at most. Where the cloth is deeper in the body than that, or squeezed under an arm, fix it on the cloth (more ease, a few more seconds of Play) and click **Update**.
