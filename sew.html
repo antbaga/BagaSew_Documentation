@@ -74,6 +74,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#trim-b">Trim (B)</a>
         <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#fur-edge">Fur Edge</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#buttons-that-fasten">Buttons that fasten</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#lacing">Lacing</a>
@@ -236,7 +238,7 @@
   <figcaption>1 elastic, 2 topstitch, 3 zip, 4 buttons, then click an edge. Drag the zip slider to open it. 5 (button) and 6 (lacing) are below.</figcaption>
 </figure>
 
-<p>Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose which:</p>
+<p>Click an edge to put a trim on it. Press 1 to 9 or 0, or pick in the bar, to choose which:</p>
 <table>
 <thead>
 <tr>
@@ -291,6 +293,11 @@
 <td>A covered cord along a free edge, or in the seam when the edge is sewn</td>
 <td>Cord (diameter, 3 mm by default)</td>
 </tr>
+<tr>
+<td>0 Fur Edge</td>
+<td>A strip of fur along the edge: the ruff of a hood, the cuffs of a parka. See <a href="#fur-edge">Fur Edge</a></td>
+<td>Width (7 cm by default), Roll or Band, Hairs</td>
+</tr>
 </tbody>
 </table>
 <figure class="demo">
@@ -313,6 +320,40 @@
 </ul>
 <p>Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.</p>
 <p>An edge takes one finish: a hem, a binding or a piping. A hem or a binding goes on a free edge only; on a seam, use a <a href="#seam-finish">seam finish</a>. A seam takes one piping.</p>
+<h3 id="fur-edge">Fur Edge</h3>
+<figure class="demo">
+  <img src="assets/img/fur-edge.png" alt="A sleeve with a band of rabbit fur at its cuff." loading="lazy" width="400">
+  <figcaption>Fur Edge as a Band, in Rabbit fur, on a cuff (Final Look, Medium).</figcaption>
+</figure>
+
+<p>A Fur Edge sews a strip of fur along an edge. Its hairs are the hairs of the fur fabric it is cut in (see <a href="simulation.html#furs">Furs</a>), so they show in the Final Look only.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Width</td>
+<td>How wide the strip is, from 2 to 20 cm, before the hairs</td>
+</tr>
+<tr>
+<td>Roll / Band</td>
+<td>Roll: a round strip just over the edge, the hairs standing out all round it (a hood ruff). Band: a flat strip on the outside along the edge, the hairs lying across it, away from the piece (a cuff, a hem)</td>
+</tr>
+<tr>
+<td>Hairs</td>
+<td>Out: on the outside only. Front: the outside and the edge. All: all round</td>
+</tr>
+<tr>
+<td>Fur</td>
+<td>Which fur, in the Selection box with the Fur Edge selected (Coyote fur by default). The next Fur Edge takes the same one</td>
+</tr>
+</tbody>
+</table>
+<p>The strip thins to nothing at the ends of the edge, unless the next edge has a Fur Edge too: put one on each edge of a hood opening to go round it without a gap. A Fur Edge goes over a hem, a binding or a piping on the same edge.</p>
 <h3 id="buttons-that-fasten">Buttons that fasten</h3>
 <p>By default buttons are decorative: they show on the cloth and on the pattern, and a row on a sewn edge closes that seam like a zip. Turn on <strong>Fastens</strong> in the bar (Button or Buttons) to make buttons that really hold the cloth with a buttonhole:</p>
 <ul>

@@ -74,6 +74,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#fabrics">Fabrics</a>
         <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#furs">Furs</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#my-fabric-measured">My fabric (measured)</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#a-fabric-per-piece">A fabric per piece</a>
@@ -228,6 +230,33 @@
 </tbody>
 </table>
 <p>The fabric sets how heavy, stretchy and stiff the cloth is in the simulation, and how the pattern is flattened: a knit is cut with negative ease.</p>
+<h3 id="furs">Furs</h3>
+<p>The library has furs with real hairs: Coyote fur, Silver fox fur, Rabbit fur, Shaggy faux fur (dyed), Faux fur, Teddy plush, Curly lamb and Sherpa. In the <strong>Final Look</strong> their hairs grow on the cloth as curves; in the simulation and while editing, the cloth only shows the fur's colour and sheen.</p>
+<p><img alt="The furs of the library, with their hairs" src="assets/img/furs.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Final Look Quality</th>
+<th>Hairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draft</td>
+<td>None in the viewport (a render still has them all)</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>One hair in five in the viewport</td>
+</tr>
+<tr>
+<td>High</td>
+<td>All of them</td>
+</tr>
+</tbody>
+</table>
+<p>The hairs lie down the grain of the piece: the grain arrow is the nap. <strong>Nap</strong> in the Selection box (Down / Up) turns them the other way on that piece, as when a fur piece is cut upside down.</p>
+<p>Every fur setting is in the fabric's look (<strong>BagaSew &gt; Fabric</strong> in the Shader Editor, section <strong>Real Hairs</strong>): Hairs per cm², Lie, Fluff, Locks, Lock Size, Guard Hairs per cm², Guard Length, Hair Thickness, and Pile Length for how long they are. <strong>Colour</strong> is the colour at the root, <strong>Tip Colour</strong> at the tip (frosted or dark tips), <strong>Guard Tips</strong> the tips of the guard hairs. Make your own fur with <strong>New Fabric From This One</strong>. Any pile fabric gets real hairs as soon as Hairs per cm² is above 0.</p>
 <h3 id="my-fabric-measured">My fabric (measured)</h3>
 <p>Pick <strong>My fabric</strong> to enter a cloth you have at hand:</p>
 <table>
