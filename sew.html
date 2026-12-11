@@ -66,6 +66,8 @@
     <ul class="current">
     <li class="toctree-l2"><a class="reference internal" href="#sew-s">Sew (S)</a>
         <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#seam-finish">Seam finish</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#sewing-a-piece-onto-another-patch-pocket">Sewing a piece onto another (patch pocket)</a>
     </li>
         </ul>
@@ -189,6 +191,39 @@
 
 <p><strong>Close Gaps Under</strong> (bar, 5 cm by default): two pieces drawn next to each other never touch exactly. When the two edges you sew are closer than this, both pieces grow along the body until they meet half way (overlapping pieces are trimmed back), so the seam closes without stretching the cloth. <strong>Close Gaps Now</strong> does the same for every seam. 0 turns it off.</p>
 <p>Two edges of different lengths can be sewn on purpose: the longer one is gathered by the simulation, and the pattern says "GATHER to" with the target length.</p>
+<h3 id="seam-finish">Seam finish</h3>
+<p>How a seam is finished shows in the <a href="mesh.html#final-look-and-details">Final Look</a>. Pick it in the second row of the bar before you sew, or select a seam with <strong>Select</strong> and change it there:</p>
+<table>
+<thead>
+<tr>
+<th>Finish</th>
+<th>What shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain</td>
+<td>The seam line, a slight groove, the allowances pressed open under it</td>
+</tr>
+<tr>
+<td>Topstitched</td>
+<td>One row of stitches beside the seam, on one side (<strong>Stitch</strong>: its distance from the seam, 6 mm by default)</td>
+</tr>
+<tr>
+<td>Flat-felled</td>
+<td>Two rows of stitches on one side, the allowances folded under them (jeans, shirts)</td>
+</tr>
+<tr>
+<td>French</td>
+<td>A clean, narrow seam with no stitches showing</td>
+</tr>
+<tr>
+<td>Piped</td>
+<td>A covered cord standing out of the seam</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Other Side</strong> (Select) shows the finish on the other piece of the seam.</p>
 <h3 id="sewing-a-piece-onto-another-patch-pocket">Sewing a piece onto another (patch pocket)</h3>
 <p>Every piece has a <strong>Layer</strong> (Piece box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.</p>
 <p>With Sew, click an edge and then the <strong>inside</strong> of the piece it lies on: the edge is sewn onto that piece. For a patch pocket, sew three edges and leave the top open. The position is kept in the flat pattern of the piece underneath, drawn on the table and printed on the pattern with the name of the pocket.</p>
@@ -199,7 +234,7 @@
   <figcaption>1 elastic, 2 topstitch, 3 zip, 4 buttons, then click an edge. Drag the zip slider to open it. 5 (button) and 6 (lacing) are below.</figcaption>
 </figure>
 
-<p>Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose which:</p>
+<p>Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose which:</p>
 <table>
 <thead>
 <tr>
@@ -221,7 +256,7 @@
 </tr>
 <tr>
 <td>3 Zip</td>
-<td>On a sewn edge, closes its seam</td>
+<td>On a sewn edge, closes its seam. In the Final Look: metal teeth, tape, slider and pull</td>
 <td></td>
 </tr>
 <tr>
@@ -238,6 +273,21 @@
 <td>6 Lacing</td>
 <td>Click an edge, then the edge on the other side: rings along both and one cord through them. The cord pulls the two edges together in the simulation</td>
 <td>Eyelets (on each side, 4 by default), Pattern, Gap, Cord, Flat, Ends, Rings (see <a href="#lacing">Lacing</a>)</td>
+</tr>
+<tr>
+<td>7 Hem</td>
+<td>A free edge turned under and stitched. The edge is thicker in the Final Look</td>
+<td>Width (2.5 cm by default), Turned Twice (the raw edge hidden), Stitch (distance of its row from the edge, 0: a blind hem)</td>
+</tr>
+<tr>
+<td>8 Binding</td>
+<td>A strip of cloth folded over a free edge, stitched through</td>
+<td>Width (8 mm by default)</td>
+</tr>
+<tr>
+<td>9 Piping</td>
+<td>A covered cord along a free edge, or in the seam when the edge is sewn</td>
+<td>Cord (diameter, 3 mm by default)</td>
 </tr>
 </tbody>
 </table>
@@ -260,6 +310,7 @@
 <li>The pattern marks every button and eyelet, and gives the length of cord to cut (the runs through the rings, plus the bow, knots or cord lock).</li>
 </ul>
 <p>Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.</p>
+<p>An edge takes one finish: a hem, a binding or a piping. A hem or a binding goes on a free edge only; on a seam, use a <a href="#seam-finish">seam finish</a>. A seam takes one piping.</p>
 <h3 id="buttons-that-fasten">Buttons that fasten</h3>
 <p>By default buttons are decorative: they show on the cloth and on the pattern, and a row on a sewn edge closes that seam like a zip. Turn on <strong>Fastens</strong> in the bar (Button or Buttons) to make buttons that really hold the cloth with a buttonhole:</p>
 <ul>
@@ -328,7 +379,7 @@
   <figcaption>Buttons put at points of the straps and lapels, and a lacing across the back (Vest Dress, rendered in Cycles).</figcaption>
 </figure>
 
-<p>Buttons, eyelets and laces are not only marks: the object <strong>Trims</strong>, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the <a href="mesh.html">production mesh</a>, sitting on the mesh while the mesh shows. It has two materials, <em>BagaSew Metal</em> and <em>BagaSew Lace</em>: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.</p>
+<p>Buttons, eyelets and laces are not only marks: the object <strong>Trims</strong>, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the <a href="mesh.html">production mesh</a>, sitting on the mesh while the mesh shows. It has the materials <em>BagaSew Metal</em>, <em>BagaSew Lace</em> and <em>BagaSew Thread</em> (the stitches of the Final Look, tinted from the fabric), and <em>BagaSew Zip</em> when there is a zip: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.</p>
               
             </div>
           </div><footer>

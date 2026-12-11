@@ -94,6 +94,12 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#export">Export</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#final-look-and-details">Final Look and details</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#fine-settle">Fine Settle</a>
+    </li>
+        </ul>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#good-to-know">Good to know</a>
     </li>
     </ul>
@@ -161,8 +167,12 @@
 <td>Size of the quads. Smaller: a denser mesh</td>
 </tr>
 <tr>
+<td>From Fabric</td>
+<td>Each piece as thick as its fabric (on by default): about 0.2 mm for a satin, 0.75 mm for a denim, 2.4 mm for a wool coating. A hem or a binding makes its edge thicker</td>
+</tr>
+<tr>
 <td>Thickness</td>
-<td>A Solidify modifier that grows outwards from the body. 0: a single sheet</td>
+<td>With From Fabric off: one thickness for the whole garment, a Solidify modifier that grows outwards from the body. 0: a single sheet</td>
 </tr>
 <tr>
 <td>High-Poly for Baking</td>
@@ -187,8 +197,8 @@
 <li><strong>One row of quads along the outline</strong>: a clean loop along every seam and hem, with one quad in each corner.</li>
 <li>A narrow band between the two, where the few triangles are.</li>
 <li><strong>Seams are welded</strong>: the two edges of a seam get the same number of quads, so the garment is one mesh. A seam the simulation has not closed yet, or an open zip, keeps its two edges; the box tells you how many are still open.</li>
-<li>Buttons, eyelets and laces (<a href="sew.html#trim-b">Trim</a>) are in their own object, <em>Trims</em>. While the mesh shows they sit on its surface, and <strong>Export</strong> writes them with the mesh.</li>
-<li>Fold lines and topstitches drawn with <strong>Line</strong> run along edges of the mesh. They are marked by the edge attributes <code>fold</code> and <code>topstitch</code>, so you can select them, crease them or lay stitches along them.</li>
+<li>Buttons, eyelets, laces, zips and the threads of the stitches (<a href="sew.html#trim-b">Trim</a>) are in their own object, <em>Trims</em>. While the mesh shows they sit on its surface, and <strong>Export</strong> writes them with the mesh.</li>
+<li>Fold lines and topstitches drawn with <strong>Line</strong> run along edges of the mesh. They are marked by the edge attributes <code>fold</code> and <code>topstitch</code>, so you can select them or lay stitches along them. Fold lines are already creased.</li>
 </ul>
 <h2 id="uv-maps">UV maps</h2>
 <figure class="still">
@@ -252,6 +262,52 @@
 </tbody>
 </table>
 <p>The mesh is a normal Blender object, so you can also export it with Blender's own exporters.</p>
+<h2 id="final-look-and-details">Final Look and details</h2>
+<figure class="still">
+  <img src="assets/img/details-before-after.png" alt="The Vest Dress before and after: seams, topstitches, hems, bindings, piping and a zip." loading="lazy">
+  <figcaption>Top: the Final Look without details. Bottom: with its details (High).</figcaption>
+</figure>
+
+<p><strong>Final Look</strong> (Display box) shows the garment as this mesh, with its fabrics and its trims. <strong>Quality</strong> sets how much detail it gets:</p>
+<table>
+<thead>
+<tr>
+<th>Quality</th>
+<th>What shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draft</td>
+<td>The mesh and its thickness only. Fast</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>The details below, a stitch about 3 mm long</td>
+</tr>
+<tr>
+<td>High</td>
+<td>Finer details, rounder threads and hardware</td>
+</tr>
+</tbody>
+</table>
+<p>The details are made from the flat pattern, so they sit exactly where the pattern says:</p>
+<ul>
+<li><strong>Seams</strong>: the seam line, a slight groove, the allowances pressed under the cloth, a little puckering along the stitches. Each <a href="sew.html#seam-finish">seam finish</a> has its own look.</li>
+<li><strong>Stitches</strong>: every topstitch, hem stitch and stitch line is a row of real threads in the <em>Trims</em> object, sunk into small holes in the cloth.</li>
+<li><strong>Hems, bindings, piping</strong> (<a href="sew.html#trim-b">Trim</a>): the turned edge, its band and its stitch; the strip over the edge; the covered cord.</li>
+<li><strong>Zips</strong>: two rows of metal teeth hooked into each other, the tape, the slider where you left it, its pull, the stops.</li>
+</ul>
+<figure class="still">
+  <img src="assets/img/zip.png" alt="A metal zip on the fly of the shorts, its slider and pull." loading="lazy" width="480">
+  <figcaption>A zip in the Final Look (High).</figcaption>
+</figure>
+<ul>
+<li><strong>Fold lines</strong>: a sharp crease.</li>
+</ul>
+<p>The mesh gets a <em>Subdivision</em> and a <em>Displace</em> modifier (the relief of seams and hems, image <em>BagaSew Relief</em>) before its thickness, and the fabric material reads a finer image, <em>BagaSew Detail</em>, for the stitches. Both images are packed in the .blend. They are made again only when the pattern, the seams or the trims change. <strong>Export</strong> writes the mesh without them.</p>
+<h3 id="fine-settle">Fine Settle</h3>
+<p><strong>Fine Settle</strong> (under Final Look) simulates the cloth again with smaller triangles, then shows the Final Look. Smaller triangles bend like the real fabric, so the folds and wrinkles come out finer. The cloth keeps its place; it runs 90 frames, and the status line shows how far it is. <strong>Particle Distance</strong> goes down to 10 mm (Medium) or 7 mm (High) and stays there: set it back for fast editing. The difference is clear on soft fabrics and small on stiff ones (a wool coating).</p>
 <h2 id="good-to-know">Good to know</h2>
 <ul>
 <li>The mesh keeps 3 mm off the body: points that are in the body are lifted off it, by 8 mm at most. Where the cloth is deeper in the body than that, or squeezed under an arm, fix it on the cloth (more ease, a few more seconds of Play) and click <strong>Update</strong>.</li>
