@@ -125,12 +125,19 @@ A lacing is one cord through two rows of rings. In the simulation the cord slide
 
 | Setting | What it does |
 | --- | --- |
-| Pattern | **Crossed** (corsets, boots, bodices; tied in a bow), **Ladder** (straight bars, the cord runs down under each side), **Zigzag** (one cord back and forth between rings set half a step apart: tensioners, shade sails, covers), **Spiral** (the cord wound round both edges: a sail laced to a mast, a tarp to a frame). Choosing a pattern also sets its usual rings, ends and cord, which you can change afterwards |
+| Pattern | **Crossed** (corsets, boots, bodices; tied in a bow), **Ladder** (straight bars, the cord runs down under each side), **Zigzag** (one cord back and forth between rings set half a step apart: tensioners, shade sails, covers), **Spiral** (the cord wound round both edges: a sail laced to a mast, a tarp to a frame). Choosing a pattern also sets its usual rings, ends, cord and lace, which you can change afterwards |
 | Gap | How far apart the cord holds the two edges once pulled |
-| Cord | Thickness of the cord |
-| Flat | A flat ribbon instead of a round cord |
+| Lace | **Round Cord** (smooth), **Twisted** (a rope of three plies), **Braided** (like a shoelace), **Ribbon** (a flat satin ribbon lying on the cloth, its bow tied with two ears and a band round the middle) |
+| Cord | Thickness of a round cord |
+| Width | Width of a ribbon |
+| Tips | Aglets on the free ends of a cord; on a ribbon, its ends cut in a swallowtail |
 | Ends | **Bow**, **Knots** (a stopper knot at each end), **Cord Lock**, **Tucked** (out of sight) |
 | Rings | **Eyelets** or bigger **Grommets** |
+
+<figure class="still">
+  <img src="assets/img/laces.png" alt="The back lacing of the Vest Dress as a braided lace, a twisted cord and a satin ribbon." loading="lazy">
+  <figcaption>Braided, Twisted and Ribbon (Final Look, High).</figcaption>
+</figure>
 
 A new lacing between two edges sewn to each other is laced shut. Between two free edges it pulls them to 2 cm apart. Over edges that are sewn to other pieces (a decorative lacing across seams) it holds them where they are until you pull it.
 
