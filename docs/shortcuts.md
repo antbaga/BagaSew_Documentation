@@ -34,6 +34,7 @@ All shortcuts work inside Edit Cloth. Navigation (orbit, pan, zoom, numpad views
 | Space | Play / stop the simulation |
 | T | Fit map on / off |
 | Shift+T | Next fit map |
+| Shift+A | [Asset shelf](assets.md) open / closed |
 | Alt + drag on the cloth | Pull the cloth (3D view, any tool) |
 | Ctrl+Z / Ctrl+Shift+Z | Undo / redo (during a gesture: its last step) |
 | Right click | Leave Edit Cloth |

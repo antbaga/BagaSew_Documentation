@@ -35,6 +35,7 @@ The buttons at the bottom of the 3D view:
 | Reset | | Put every piece back where it was drawn |
 | Fit map | T | Colour the cloth by how it fits ([Fit map](fit-map.md)); Shift+T shows the next map |
 | Assembly | | Plays the assembly: flat pieces to sewn garment |
+| Assets | Shift+A | Open the [asset shelf](assets.md): drag fabrics, buttons, trims, garments and studio lights onto the cloth |
 | Assembly slider | | Drag from 0 % (every piece flat, apart from the body, with the threads of its seams) to 100 % (the garment as it is) |
 
 <figure class="demo">
