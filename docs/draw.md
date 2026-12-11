@@ -100,7 +100,7 @@ A part of a cylinder that stands off the body: an arch over an arm, a puffed sle
 | Backspace / Ctrl+Z | One click back |
 | Right click | Drop the shell (again: leave Edit Cloth) |
 
-The shell turns red where it would come within 5 mm of the body. A cylinder lies flat without stretching, so the piece is an exact rectangle: as wide as the arc is long, as high as the axis, the grain along the axis. It **holds its shape** in the simulation (see [Hold Shape](simulation.md#hold-shape)). On the table, Shell drags a plain rectangle.
+While the arc is swept, the shell turns red when it would come within 5 mm of the body. A cylinder lies flat without stretching, so the piece is an exact rectangle: as wide as the arc is long, as high as the axis, the grain along the axis. It **holds its shape** in the simulation (see [Hold Shape](simulation.md#hold-shape)). On the table, Shell drags a plain rectangle.
 
 ## Copy Piece (K)
 
