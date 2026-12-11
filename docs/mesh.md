@@ -72,7 +72,7 @@ You can make the mesh on a posed character: it is taken back to the rest pose of
 | glTF (.glb) | Game engines and the web. A skinned mesh is exported with its rig |
 | FBX (.fbx) | Game engines and other 3D software. A skinned mesh is exported with its rig |
 | OBJ (.obj) | Sculpting and texturing software |
-| USD (.usdc) | Pipelines built on USD |
+| USD (.usdc) | Pipelines built on USD. The hairs of furs go too, as curves |
 
 The mesh is a normal Blender object, so you can also export it with Blender's own exporters.
 
@@ -97,6 +97,7 @@ The details are made from the flat pattern, so they sit exactly where the patter
 - **Stitches**: every topstitch, hem stitch and stitch line is a row of real threads in the *Trims* object, sunk into small holes in the cloth.
 - **Hems, bindings, piping** ([Trim](sew.md#trim-b)): the turned edge, its band and its stitch; the strip over the edge; the covered cord.
 - **Zips**: two rows of metal teeth hooked into each other, the tape, the slider where you left it, its pull, the stops.
+- **Furs**: the hairs of a [fur fabric](simulation.md#furs) and of a [Fur Edge](sew.md#fur-edge), as curves: none in the viewport at Draft, one in five at Medium, all at High. A render always has them all.
 
 <figure class="still">
   <img src="assets/img/zip.png" alt="A metal zip on the fly of the shorts, its slider and pull." loading="lazy" width="480">

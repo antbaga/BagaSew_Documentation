@@ -58,7 +58,7 @@ This is an ordering of layers, not a full cloth-on-cloth collision (see [Cloth C
   <figcaption>1 elastic, 2 topstitch, 3 zip, 4 buttons, then click an edge. Drag the zip slider to open it. 5 (button) and 6 (lacing) are below.</figcaption>
 </figure>
 
-Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose which:
+Click an edge to put a trim on it. Press 1 to 9 or 0, or pick in the bar, to choose which:
 
 | Trim | Effect | Setting |
 | --- | --- | --- |
@@ -71,6 +71,7 @@ Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose w
 | 7 Hem | A free edge turned under and stitched. The edge is thicker in the Final Look | Width (2.5 cm by default), Turned Twice (the raw edge hidden), Stitch (distance of its row from the edge, 0: a blind hem) |
 | 8 Binding | A strip of cloth folded over a free edge, stitched through | Width (8 mm by default) |
 | 9 Piping | A covered cord along a free edge, or in the seam when the edge is sewn | Cord (diameter, 3 mm by default) |
+| 0 Fur Edge | A strip of fur along the edge: the ruff of a hood, the cuffs of a parka. See [Fur Edge](#fur-edge) | Width (7 cm by default), Roll or Band, Hairs |
 
 <figure class="demo">
   <img class="film" src="assets/gifs/trim-kind-elastic.gif" alt="Click an edge: it gathers on Play." loading="lazy" width="480">
@@ -92,6 +93,24 @@ Click an edge to put a trim on it. Press 1 to 9, or pick in the bar, to choose w
 Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.
 
 An edge takes one finish: a hem, a binding or a piping. A hem or a binding goes on a free edge only; on a seam, use a [seam finish](#seam-finish). A seam takes one piping.
+
+### Fur Edge
+
+<figure class="demo">
+  <img src="assets/img/fur-edge.png" alt="A sleeve with a band of rabbit fur at its cuff." loading="lazy" width="400">
+  <figcaption>Fur Edge as a Band, in Rabbit fur, on a cuff (Final Look, Medium).</figcaption>
+</figure>
+
+A Fur Edge sews a strip of fur along an edge. Its hairs are the hairs of the fur fabric it is cut in (see [Furs](simulation.md#furs)), so they show in the Final Look only.
+
+| Setting | Effect |
+| --- | --- |
+| Width | How wide the strip is, from 2 to 20 cm, before the hairs |
+| Roll / Band | Roll: a round strip just over the edge, the hairs standing out all round it (a hood ruff). Band: a flat strip on the outside along the edge, the hairs lying across it, away from the piece (a cuff, a hem) |
+| Hairs | Out: on the outside only. Front: the outside and the edge. All: all round |
+| Fur | Which fur, in the Selection box with the Fur Edge selected (Coyote fur by default). The next Fur Edge takes the same one |
+
+The strip thins to nothing at the ends of the edge, unless the next edge has a Fur Edge too: put one on each edge of a hood opening to go round it without a gap. A Fur Edge goes over a hem, a binding or a piping on the same edge.
 
 ### Buttons that fasten
 

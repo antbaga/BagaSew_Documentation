@@ -46,6 +46,22 @@ The **Fabric** list (Garment box) is a library of 33 cloths, each with its weigh
 
 The fabric sets how heavy, stretchy and stiff the cloth is in the simulation, and how the pattern is flattened: a knit is cut with negative ease.
 
+### Furs
+
+The library has furs with real hairs: Coyote fur, Silver fox fur, Rabbit fur, Shaggy faux fur (dyed), Faux fur, Teddy plush, Curly lamb and Sherpa. In the **Final Look** their hairs grow on the cloth as curves; in the simulation and while editing, the cloth only shows the fur's colour and sheen.
+
+![The furs of the library, with their hairs](assets/img/furs.png)
+
+| Final Look Quality | Hairs |
+| --- | --- |
+| Draft | None in the viewport (a render still has them all) |
+| Medium | One hair in five in the viewport |
+| High | All of them |
+
+The hairs lie down the grain of the piece: the grain arrow is the nap. **Nap** in the Selection box (Down / Up) turns them the other way on that piece, as when a fur piece is cut upside down.
+
+Every fur setting is in the fabric's look (**BagaSew > Fabric** in the Shader Editor, section **Real Hairs**): Hairs per cm², Lie, Fluff, Locks, Lock Size, Guard Hairs per cm², Guard Length, Hair Thickness, and Pile Length for how long they are. **Colour** is the colour at the root, **Tip Colour** at the tip (frosted or dark tips), **Guard Tips** the tips of the guard hairs. Make your own fur with **New Fabric From This One**. Any pile fabric gets real hairs as soon as Hairs per cm² is above 0.
+
 ### My fabric (measured)
 
 Pick **My fabric** to enter a cloth you have at hand:
