@@ -72,6 +72,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#trim-b">Trim (B)</a>
         <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#buttons-that-fasten">Buttons that fasten</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#lacing">Lacing</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#buttons-eyelets-and-laces-in-3d">Buttons, eyelets and laces in 3D</a>
@@ -219,13 +221,13 @@
 </tr>
 <tr>
 <td>4 Buttons</td>
-<td>A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other</td>
-<td>Count (5 by default)</td>
+<td>A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other. With <strong>Fastens</strong> on, click the edge with the buttonholes next (see <a href="#buttons-that-fasten">Buttons that fasten</a>)</td>
+<td>Count (5 by default), Fastens</td>
 </tr>
 <tr>
 <td>5 Button</td>
-<td>One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff</td>
-<td>Size (diameter, 1.8 cm by default)</td>
+<td>One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff. With <strong>Fastens</strong> on, click where its buttonhole goes next</td>
+<td>Size (diameter, 1.8 cm by default), Fastens</td>
 </tr>
 <tr>
 <td>6 Lacing</td>
@@ -238,11 +240,25 @@
 <li><strong>O</strong> over a zip, buttons or a lacing on a seam opens or closes it; an open closure leaves the seam open in the simulation. One closure per seam.</li>
 <li>A zip on a seam has a <strong>slider</strong>, a handle drawn on the cloth and on the table. Drag it along the zip to open it as far as you like: the seam is held below the slider only, live while the simulation runs. One pull is one undo step.</li>
 <li>A <strong>lacing</strong> between two edges sewn to each other is the closure of that seam (a lace-up opening). Between two edges that are not sewn together it pulls them towards each other, like a corset lacing across a back. Esc forgets the first edge.</li>
-<li><strong>X</strong> removes the trims from the edge under the mouse, or the button under it.</li>
+<li><strong>X</strong> removes the trims from the edge under the mouse, or the button under it. Over a row of buttons that fastens, X removes its buttonholes and the buttons become decorative again.</li>
 <li>The settings in the bar keep changing the trim put on last.</li>
 <li>The pattern marks every button and eyelet, and gives the length of cord to cut (the runs through the rings, plus the bow, knots or cord lock).</li>
 </ul>
 <p>Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.</p>
+<h3 id="buttons-that-fasten">Buttons that fasten</h3>
+<p>By default buttons are decorative: they show on the cloth and on the pattern, and a row on a sewn edge closes that seam like a zip. Turn on <strong>Fastens</strong> in the bar (Button or Buttons) to make buttons that really hold the cloth with a buttonhole:</p>
+<ul>
+<li><strong>A row</strong>: click the edge for the buttons, then the edge for the buttonholes (usually the other front). Each buttonhole sits in front of its button, 1.2 cm in from its edge, so the two edges overlap like a placket once buttoned.</li>
+<li><strong>One button</strong>: click where the button goes, then where its buttonhole goes, on another piece or further along the same one.</li>
+<li>Press <strong>Esc</strong> (or right-click) instead of the second click to keep the buttons decorative. With Fastens on, clicking a decorative button lets you pick its buttonhole.</li>
+</ul>
+<p>In the simulation each button is pulled onto its buttonhole and held there firmly, with the buttonhole side on top. While the simulation plays, the cloth closes on its own.</p>
+<ul>
+<li><strong>Click a button</strong> (or its buttonhole) to undo it, click again to do it up. One click is one undo step and the simulation doesn't restart.</li>
+<li><strong>O</strong> over either edge of a row undoes all its buttons, or does them all up.</li>
+<li>In 3D, a button that is done up sits on its buttonhole. When it's undone, it goes back to where it is sewn and the buttonhole shows as a slot.</li>
+<li>The pattern marks a drill hole for each button and a line for each buttonhole, with its length (button width + 3 mm).</li>
+</ul>
 <h3 id="lacing">Lacing</h3>
 <p>A lacing is one cord through two rows of rings. In the simulation the cord slides through the rings: it pulls the two edges together until they are as far apart as the <strong>Gap</strong>, and it goes slack when they are closer. It never pushes them apart.</p>
 <ul>
