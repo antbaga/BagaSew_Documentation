@@ -80,6 +80,8 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#buttons-eyelets-and-laces-in-3d">Buttons, eyelets and laces in 3D</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#models-and-materials">Models and materials</a>
+    </li>
         </ul>
     </li>
     </ul>
@@ -225,7 +227,7 @@
 </table>
 <p><strong>Other Side</strong> (Select) shows the finish on the other piece of the seam.</p>
 <h3 id="sewing-a-piece-onto-another-patch-pocket">Sewing a piece onto another (patch pocket)</h3>
-<p>Every piece has a <strong>Layer</strong> (Piece box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.</p>
+<p>Every piece has a <strong>Layer</strong> (Selection box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.</p>
 <p>With Sew, click an edge and then the <strong>inside</strong> of the piece it lies on: the edge is sewn onto that piece. For a patch pocket, sew three edges and leave the top open. The position is kept in the flat pattern of the piece underneath, drawn on the table and printed on the pattern with the name of the pocket.</p>
 <p>This is an ordering of layers, not a full cloth-on-cloth collision (see <a href="simulation.html#cloth-collision">Cloth Collision</a>).</p>
 <h2 id="trim-b">Trim (B)</h2>
@@ -395,6 +397,41 @@
 </figure>
 
 <p>Buttons, eyelets and laces are not only marks: the object <strong>Trims</strong>, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the <a href="mesh.html">production mesh</a>, sitting on the mesh while the mesh shows. It has the materials <em>BagaSew Metal</em>, <em>BagaSew Lace</em> and <em>BagaSew Thread</em> (the stitches of the Final Look, tinted from the fabric), and <em>BagaSew Zip</em> when there is a zip: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.</p>
+<h3 id="models-and-materials">Models and materials</h3>
+<figure markdown>
+  <img src="assets/img/hardware-library.png" alt="The button models and the materials of the hardware library." loading="lazy">
+  <figcaption>The hardware library: button and ring models, and their materials (all procedural).</figcaption>
+</figure>
+
+<p>Pick a button, a row of buttons, a lacing or a zip in Edit Cloth: the <strong>Selection</strong> box shows its look on top, as two pictures. A click on a picture opens the library, with only what fits what is selected:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Models</th>
+<th>Materials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buttons</td>
+<td>Classic, Sewing 4-Hole, Shirt 2-Hole, Coat 4-Hole, Dome Shank, Crest Shank, Jeans Tack, Snap, Toggle</td>
+<td>Metals (Polished Brass, Antique Brass, Nickel, Old Silver, Copper, Gunmetal, Matte Black), Dark and Light Horn, Mother of Pearl, Olive Wood, Corozo, Ink, Ivory and Black Resin</td>
+</tr>
+<tr>
+<td>Lacing rings</td>
+<td>Simple Eyelet, Eyelet, Grommet</td>
+<td>The metals</td>
+</tr>
+<tr>
+<td>Zip teeth and slider</td>
+<td>Metal Teeth</td>
+<td>The metals</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Model's Own</strong> keeps the material the model comes in. A sewing button gets its thread through the holes, crossed on four holes. <strong>All Alike</strong> (on by default) changes every button that looked like the selected one with it; turn it off to change this one alone.</p>
+<p>The materials are made of nodes only, with no image. Each part has its own grain (no two horn buttons are the same), read from the attribute <em>bs_local</em> of the Trims object. Each one is a material of its own (<em>BagaSew Dark Horn</em>, ...), so you can open it and change it. The models follow the <strong>Quality</strong> of the Final Look: Draft, Medium or High.</p>
               
             </div>
           </div><footer>
