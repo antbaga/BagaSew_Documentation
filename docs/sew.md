@@ -101,6 +101,7 @@ A lacing is one cord through two rows of rings. In the simulation the cord slide
 
 - **Select a lacing**: with the Trim tool, click its cord or one of its rings (it lights up in yellow). Its settings show in the bar and every change applies to it. A new lacing is selected as soon as it is made.
 - **Tighten it**: in the 3D view a pull ring hangs under each lacing, like the two ends of the cord. Drag it down to pull the lacing tighter, up to let it out. The label shows the gap it is laced to and the gap on the cloth right now. While the simulation plays, the cloth follows at once. One pull is one undo step. You can also type the gap in the bar.
+- **Shorten it**: the lacing selected shows a handle at each end, on its edge. Drag one along the edge to make the lacing shorter or longer, up to the whole edge. The eyelets close up over the new length and the other edge follows. One drag is one undo step.
 - **O** over a lacing unlaces it (the rings stay), **X** removes it.
 
 | Setting | What it does |
