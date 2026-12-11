@@ -23,7 +23,7 @@ Click a piece, then in the **Cutting Layout** box:
 
 | Setting | What it does |
 | --- | --- |
-| Name | Printed on the piece (Piece box) |
+| Name | Printed on the piece (Selection box) |
 | Cut | How many times the piece is cut |
 | Mirrored Pairs | Every other copy is cut mirrored: a left and a right |
 | Note | Printed on the piece: interfacing, lining, a reminder |

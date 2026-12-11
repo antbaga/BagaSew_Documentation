@@ -60,7 +60,7 @@ Pick **My fabric** to enter a cloth you have at hand:
 
 ### A fabric per piece
 
-**Fabric** in the Piece box cuts that piece in another cloth (a lining, a contrast, an interfaced piece). It is printed on the piece.
+**Fabric** in the Selection box cuts that piece in another cloth (a lining, a contrast, an interfaced piece). It is printed on the piece.
 
 ## Fabric Direction (W)
 
@@ -84,11 +84,11 @@ On every flat piece, the lengthwise grain points up the table (+Y).
 
 - **Ease** (Garment box and Draw Piece bar, 0 by default): room between the body and the pieces drawn next. They are cut from the body grown by this much, so they are bigger than the body, start that far off it, and hang loose under Play.
 - **Off the Body** (Draw Piece bar): how far from the body a new piece is placed.
-- **Tighter / Looser**: the whole garment (Garment box) or one piece (Piece box) 2 % smaller or bigger all round.
+- **Tighter / Looser**: the whole garment (Garment box) or one piece (Selection box) 2 % smaller or bigger all round.
 
 ## Hold Shape
 
-**Hold Shape** (Piece box, 3D view): the piece keeps the shape it was drawn in while the cloth is simulated, like a piece that is interfaced, boned or moulded. Each point of its cloth is pulled back to where it was drawn, and that place moves with the body when the body moves (a pose, a frame of the animation). It is on for a [Shell](draw.md#shell) and works on any piece: a collar that stands, a cuff, a brim, a basket. Other pieces can be sewn to it and hang from it.
+**Hold Shape** (Selection box, 3D view): the piece keeps the shape it was drawn in while the cloth is simulated, like a piece that is interfaced, boned or moulded. Each point of its cloth is pulled back to where it was drawn, and that place moves with the body when the body moves (a pose, a frame of the animation). It is on for a [Shell](draw.md#shell) and works on any piece: a collar that stands, a cuff, a brim, a basket. Other pieces can be sewn to it and hang from it.
 
 **Firmness** sets how much the piece gives under its own weight:
 

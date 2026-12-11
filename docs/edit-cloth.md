@@ -65,7 +65,7 @@ The panel keeps Edit Cloth and the state of the garment (pieces, seams, messages
 | --- | --- |
 | Avatar, Garments | Only with an avatar as the body ([Avatar & garments](avatar.md)) |
 | Garment | Body, Wearer or Target Shape, Fabric, Particle Distance, Cloth Collision, Ease, Tighter / Looser, cloth colour |
-| Piece | The last piece clicked: name, fabric, layer, chamber, print, Tighter / Looser, Mirror Piece, Unfold |
+| Selection | What is selected. A piece (the last one clicked): its fabric as a picture on top, then name, layer, chamber, print, Tighter / Looser, Mirror Piece, Unfold. A button, a row of buttons, a lacing or a zip picked in Edit Cloth: its Model and Material from the [hardware library](sew.md#models-and-materials), then its own settings |
 | Print | An image printed on the cloth ([Sizes & prints](sizes-prints.md)) |
 | Sizes | Proportional grading ([Sizes & prints](sizes-prints.md)) |
 | Cutting Layout | UV Editor only ([Cutting layout & export](pattern.md)) |

@@ -29,6 +29,6 @@ Pick an image in the **Print** box: it is printed on the cloth, laid by the flat
 
 **Grain Check Print** gives a test print: 5 cm squares with an arrow along the grain.
 
-In the Piece box, a piece can have its own print, an extra **Turn** (a pocket on the bias: 45°) and **Shift**, or **No Print** (a lining, a facing).
+In the Selection box, a piece can have its own print, an extra **Turn** (a pocket on the bias: 45°) and **Shift**, or **No Print** (a lining, a facing).
 
 The print shows on the table and in the 3D view; solid viewports switch to Texture colour while there is a print. It is a UV map named *BagaSew Print* and an image texture in the material of each piece, so it renders too.

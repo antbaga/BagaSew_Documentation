@@ -45,7 +45,7 @@ How a seam is finished shows in the [Final Look](mesh.md#final-look-and-details)
 
 ### Sewing a piece onto another (patch pocket)
 
-Every piece has a **Layer** (Piece box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.
+Every piece has a **Layer** (Selection box). 0 is next to the body; a piece of a higher layer stays over the pieces of lower layers. A piece drawn over existing cloth goes one layer up by itself.
 
 With Sew, click an edge and then the **inside** of the piece it lies on: the edge is sewn onto that piece. For a patch pocket, sew three edges and leave the top open. The position is kept in the flat pattern of the piece underneath, drawn on the table and printed on the pattern with the name of the pocket.
 
@@ -151,3 +151,22 @@ A new lacing between two edges sewn to each other is laced shut. Between two fre
 </figure>
 
 Buttons, eyelets and laces are not only marks: the object **Trims**, in the cloth collection, holds a domed metal button for each button, a metal ring for each eyelet or grommet, and the cord: taut over the cloth and straight across the gap, each crossing over the run under it, with its bow, knots or cord lock, and free ends that hang down and rest on the cloth and the body. It follows the cloth while the simulation plays, it renders, and it is exported with the [production mesh](mesh.md), sitting on the mesh while the mesh shows. It has the materials *BagaSew Metal*, *BagaSew Lace* and *BagaSew Thread* (the stitches of the Final Look, tinted from the fabric), and *BagaSew Zip* when there is a zip: change them as you like, they are kept. The object goes away by itself when the garment has no buttons or laces left.
+
+### Models and materials
+
+<figure markdown>
+  <img src="assets/img/hardware-library.png" alt="The button models and the materials of the hardware library." loading="lazy">
+  <figcaption>The hardware library: button and ring models, and their materials (all procedural).</figcaption>
+</figure>
+
+Pick a button, a row of buttons, a lacing or a zip in Edit Cloth: the **Selection** box shows its look on top, as two pictures. A click on a picture opens the library, with only what fits what is selected:
+
+| | Models | Materials |
+| --- | --- | --- |
+| Buttons | Classic, Sewing 4-Hole, Shirt 2-Hole, Coat 4-Hole, Dome Shank, Crest Shank, Jeans Tack, Snap, Toggle | Metals (Polished Brass, Antique Brass, Nickel, Old Silver, Copper, Gunmetal, Matte Black), Dark and Light Horn, Mother of Pearl, Olive Wood, Corozo, Ink, Ivory and Black Resin |
+| Lacing rings | Simple Eyelet, Eyelet, Grommet | The metals |
+| Zip teeth and slider | Metal Teeth | The metals |
+
+**Model's Own** keeps the material the model comes in. A sewing button gets its thread through the holes, crossed on four holes. **All Alike** (on by default) changes every button that looked like the selected one with it; turn it off to change this one alone.
+
+The materials are made of nodes only, with no image. Each part has its own grain (no two horn buttons are the same), read from the attribute *bs_local* of the Trims object. Each one is a material of its own (*BagaSew Dark Horn*, ...), so you can open it and change it. The models follow the **Quality** of the Final Look: Draft, Medium or High.

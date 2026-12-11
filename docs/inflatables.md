@@ -25,8 +25,8 @@ With a target shape, the [fit map](fit-map.md#maps-on-a-target-shape) offers **S
 | Add Chamber | Garment box. A chamber of air with its **Pressure**, in kPa over the outside air. The first chamber takes every piece as its wall |
 | Pressure | Per chamber. Negative pressure pulls in. A sail is a chamber whose pressure is the push of the wind |
 | Remove Chamber | The X next to a chamber |
-| Chamber | Piece box: which chamber the piece is a wall of. The air pushes it outwards |
-| Inside | Piece box: the piece stands inside its chamber (a rib, a baffle, a diagonal). No push; it holds the walls by its tension |
+| Chamber | Selection box: which chamber the piece is a wall of. The air pushes it outwards |
+| Inside | Selection box: the piece stands inside its chamber (a rib, a baffle, a diagonal). No push; it holds the walls by its tension |
 
 When Play starts, the pressure rises over half a second, then follows the slider while it runs. The panel shows the volume of each chamber while playing. Around a target shape, the cloth of a chamber weighs nothing: its shape is the work of the air.
 
