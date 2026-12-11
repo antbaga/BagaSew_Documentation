@@ -36,6 +36,11 @@ Click a piece, then in the **Cutting Layout** box:
   <figcaption>Pieces and their copies on a 140 cm fabric.</figcaption>
 </figure>
 
+<figure class="demo">
+  <img class="film" src="assets/gifs/pack.gif" alt="Pack on Fabric: all pieces laid on the fabric in the shortest length." loading="lazy" width="480">
+  <figcaption>Pack on Fabric: all pieces laid on the fabric, in the shortest length it finds.</figcaption>
+</figure>
+
 **Pack on Fabric** nests every copy inside **Fabric Width**, at least **Gap** apart, with the grain kept: pieces are only moved, or turned upside down unless **With Nap** is on. It uses the real outlines, so a curve fits into another curve and a small piece goes into the hollow of a bigger one.
 
 The search runs for **Search Time** (12 s by default) with a progress bar, and the best layout so far is drawn in yellow on the table. **Esc** stops it and keeps that layout. The length of fabric needed and the share of fabric used are shown on the table, in the panel and in the export, next to the length of the plain layout in rows it started from.

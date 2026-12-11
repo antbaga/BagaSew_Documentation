@@ -20,6 +20,11 @@ Click an edge, then the edge it is sewn to, in the 3D view or on the table. Sewn
 
 **Check** (bar, on by default) marks the seams worth a look: two edges of different lengths (with both lengths and the difference), and a seam that looks twisted. Press F over a twisted seam to flip it.
 
+<figure class="demo">
+  <img class="film" src="assets/gifs/gap-fill.gif" alt="Two pieces 4 cm apart are sewn: both grow until they meet." loading="lazy" width="480">
+  <figcaption>Close Gaps: sew two edges apart by less than this, both pieces grow until they meet.</figcaption>
+</figure>
+
 **Close Gaps Under** (bar, 5 cm by default): two pieces drawn next to each other never touch exactly. When the two edges you sew are closer than this, both pieces grow along the body until they meet half way (overlapping pieces are trimmed back), so the seam closes without stretching the cloth. **Close Gaps Now** does the same for every seam. 0 turns it off.
 
 Two edges of different lengths can be sewn on purpose: the longer one is gathered by the simulation, and the pattern says "GATHER to" with the target length.
@@ -50,6 +55,16 @@ Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose w
 | 5 Button | One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff. With **Fastens** on, click where its buttonhole goes next | Size (diameter, 1.8 cm by default), Fastens |
 | 6 Lacing | Click an edge, then the edge on the other side: rings along both and one cord through them. The cord pulls the two edges together in the simulation | Eyelets (on each side, 4 by default), Pattern, Gap, Cord, Flat, Ends, Rings (see [Lacing](#lacing)) |
 
+<figure class="demo">
+  <img class="film" src="assets/gifs/trim-kind-elastic.gif" alt="Click an edge: it gathers on Play." loading="lazy" width="480">
+  <figcaption>Elastic: click an edge, it gathers on Play.</figcaption>
+</figure>
+
+<figure class="demo">
+  <img class="film" src="assets/gifs/trim-kind-buttons.gif" alt="Click an edge: a row of buttons." loading="lazy" width="480">
+  <figcaption>Buttons: click an edge, a row of buttons.</figcaption>
+</figure>
+
 - **O** over a zip, buttons or a lacing on a seam opens or closes it; an open closure leaves the seam open in the simulation. One closure per seam.
 - A zip on a seam has a **slider**, a handle drawn on the cloth and on the table. Drag it along the zip to open it as far as you like: the seam is held below the slider only, live while the simulation runs. One pull is one undo step.
 - A **lacing** between two edges sewn to each other is the closure of that seam (a lace-up opening). Between two edges that are not sewn together it pulls them towards each other, like a corset lacing across a back. Esc forgets the first edge.
@@ -75,6 +90,12 @@ In the simulation each button is pulled onto its buttonhole and held there firml
 - The pattern marks a drill hole for each button and a line for each buttonhole, with its length (button width + 3 mm).
 
 ### Lacing
+
+<figure class="demo">
+  <img class="film" src="assets/gifs/trim-kind-lacing.gif" alt="Click an edge, then the other: a lacing. Drag its ring to tighten it." loading="lazy" width="480">
+  <figcaption>Lacing: click an edge, then the other. Drag the ring: tighten.</figcaption>
+</figure>
+
 
 A lacing is one cord through two rows of rings. In the simulation the cord slides through the rings: it pulls the two edges together until they are as far apart as the **Gap**, and it goes slack when they are closer. It never pushes them apart.
 

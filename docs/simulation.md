@@ -86,6 +86,20 @@ On every flat piece, the lengthwise grain points up the table (+Y).
 - **Off the Body** (Draw Piece bar): how far from the body a new piece is placed.
 - **Tighter / Looser**: the whole garment (Garment box) or one piece (Piece box) 2 % smaller or bigger all round.
 
+## Hold Shape
+
+**Hold Shape** (Piece box, 3D view): the piece keeps the shape it was drawn in while the cloth is simulated, like a piece that is interfaced, boned or moulded. Each point of its cloth is pulled back to where it was drawn, and that place moves with the body when the body moves (a pose, a frame of the animation). It is on for a [Shell](draw.md#shell) and works on any piece: a collar that stands, a cuff, a brim, a basket. Other pieces can be sewn to it and hang from it.
+
+**Firmness** sets how much the piece gives under its own weight:
+
+| Firmness | The piece gives |
+| --- | --- |
+| 100 % | about 0.2 mm |
+| 60 % (default) | about 1.5 mm |
+| 30 % | about 7 mm |
+
+What is sewn to it pulls it out of shape about as much more as it weighs more. Changing Firmness does not restart the simulation; turning Hold Shape on or off does. Ctrl+Z keeps it, and pieces cut from a piece that holds its shape hold theirs too.
+
 ## Cloth Collision
 
 **Cloth Collision** (Garment box, off by default): the cloth does not go through itself, so folds and layers lie on each other. The simulation runs about half as slow again.

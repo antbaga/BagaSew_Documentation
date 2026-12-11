@@ -35,6 +35,16 @@ All these tools work on the body and on the table, unless noted. After an edit, 
 | Same Length | Two edges: the second takes the length of the first |
 | Lengths | Writes the length of every edge on the table |
 
+<figure class="demo">
+  <img class="film" src="assets/gifs/equal.gif" alt="Select two edges: the second takes the length of the first." loading="lazy" width="480">
+  <figcaption>Same Length: select two edges (Shift+click), the second takes the length of the first.</figcaption>
+</figure>
+
+<figure class="demo">
+  <img class="film" src="assets/gifs/smooth.gif" alt="Select a curved edge: its curve is evened out." loading="lazy" width="480">
+  <figcaption>Smooth: select a curved edge, its curve is evened out.</figcaption>
+</figure>
+
 Pointing at an edge shows its length, with the length of the edge it is sewn to ("gathered 30%" when it is longer: the simulation gathers it, and the pattern says "GATHER to"). While a point is dragged, the lengths that change follow.
 
 ## Select (Z)
@@ -58,6 +68,11 @@ Pointing at an edge shows its length, with the length of the edge it is sewn to 
 | X | Delete |
 
 The selection carries a **gizmo** in both views: red, green and blue arrows move it along one axis (X and Y on the table; X, Y and Z of the scene on the body), the white square moves it freely, the yellow ring turns it (Shift: 15° steps), and on the table the white corners of its box scale it. The bar has **Width** and **Height** of the active piece, quarter turns of the fabric, Duplicate, Mirror Copy and Delete. Each gesture is one undo step.
+
+<figure class="demo">
+  <img class="film" src="assets/gifs/mirror-copy.gif" alt="Mirror Copy: the selected pieces, left for right." loading="lazy" width="480">
+  <figcaption>Mirror Copy: the selected pieces, left for right.</figcaption>
+</figure>
 
 ## Extend (A)
 
