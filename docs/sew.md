@@ -97,15 +97,17 @@ An edge takes one finish: a hem, a binding or a piping. A hem or a binding goes 
 
 By default buttons are decorative: they show on the cloth and on the pattern, and a row on a sewn edge closes that seam like a zip. Turn on **Fastens** in the bar (Button or Buttons) to make buttons that really hold the cloth with a buttonhole:
 
-- **A row**: click the edge for the buttons, then the edge for the buttonholes (usually the other front). Each buttonhole sits in front of its button, 1.2 cm in from its edge, so the two edges overlap like a placket once buttoned.
+- **A row**: click the edge for the buttons, then the edge for the buttonholes (usually the other front). Each buttonhole sits in front of its own button, 1.2 cm in from its edge, so the two edges overlap like a placket once buttoned.
 - **One button**: click where the button goes, then where its buttonhole goes, on another piece or further along the same one.
 - Press **Esc** (or right-click) instead of the second click to keep the buttons decorative. With Fastens on, clicking a decorative button lets you pick its buttonhole.
 
 In the simulation each button is pulled onto its buttonhole and held there firmly, with the buttonhole side on top. While the simulation plays, the cloth closes on its own.
 
 - **Click a button** (or its buttonhole) to undo it, click again to do it up. One click is one undo step and the simulation doesn't restart.
+- **Drag a button** into its buttonhole to do it up, or out of it to undo it. Dropping a single button somewhere else on the cloth moves its buttonhole there.
+- In 3D a line joins each button to its buttonhole while they are apart: solid when the button is done up (the simulation is pulling it in), dashed when it's undone.
 - **O** over either edge of a row undoes all its buttons, or does them all up.
-- In 3D, a button that is done up sits on its buttonhole. When it's undone, it goes back to where it is sewn and the buttonhole shows as a slot.
+- In 3D, a button that is done up sits on its buttonhole, on top of the cloth. When it's undone, it goes back to where it is sewn and the buttonhole shows as a slot.
 - The pattern marks a drill hole for each button and a line for each buttonhole, with its length (button width + 3 mm).
 
 ### Lacing

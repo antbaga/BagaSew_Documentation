@@ -53,6 +53,7 @@ All shortcuts work inside Edit Cloth. Navigation (orbit, pan, zoom, numpad views
 | 1 to 9 (Trim) | Elastic, topstitch, zip, buttons, button, lacing, hem, binding, piping |
 | O (Trim) | Open / close a zip, buttons or a lacing on a seam; unlace / lace the lacing under the mouse; undo / do up all the buttons of a row that fastens |
 | Click a button (Trim) | Undo / do up a button that fastens |
+| Drag a button (Trim) | Into its buttonhole: do it up. Out of it: undo it |
 | Click a lacing (Trim) | Select it: its settings show in the bar |
 | Drag the pull ring (Trim) | Tighten (down) or let out (up) a lacing |
 | F | Flip a seam (Sew), put an edge on the fold (Arrange) |
