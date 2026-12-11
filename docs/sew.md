@@ -46,18 +46,33 @@ Click an edge to put a trim on it. Press 1 to 6, or pick in the bar, to choose w
 | 1 Elastic | The cloth gathers along the edge to the length of the elastic, in the simulation too. The pattern gives the length to cut the elastic | Elastic Length (70 % of the edge by default) |
 | 2 Topstitch | A visible line of stitches near the edge | From the Edge (6 mm by default) |
 | 3 Zip | On a sewn edge, closes its seam | |
-| 4 Buttons | A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other | Count (5 by default) |
-| 5 Button | One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff | Size (diameter, 1.8 cm by default) |
+| 4 Buttons | A row of buttons along the edge. On a sewn edge they close its seam. The pattern marks buttons on one piece and buttonholes on the other. With **Fastens** on, click the edge with the buttonholes next (see [Buttons that fasten](#buttons-that-fasten)) | Count (5 by default), Fastens |
+| 5 Button | One button where you click on a piece, anywhere inside it: on a tab, a lapel, a cuff. With **Fastens** on, click where its buttonhole goes next | Size (diameter, 1.8 cm by default), Fastens |
 | 6 Lacing | Click an edge, then the edge on the other side: rings along both and one cord through them. The cord pulls the two edges together in the simulation | Eyelets (on each side, 4 by default), Pattern, Gap, Cord, Flat, Ends, Rings (see [Lacing](#lacing)) |
 
 - **O** over a zip, buttons or a lacing on a seam opens or closes it; an open closure leaves the seam open in the simulation. One closure per seam.
 - A zip on a seam has a **slider**, a handle drawn on the cloth and on the table. Drag it along the zip to open it as far as you like: the seam is held below the slider only, live while the simulation runs. One pull is one undo step.
 - A **lacing** between two edges sewn to each other is the closure of that seam (a lace-up opening). Between two edges that are not sewn together it pulls them towards each other, like a corset lacing across a back. Esc forgets the first edge.
-- **X** removes the trims from the edge under the mouse, or the button under it.
+- **X** removes the trims from the edge under the mouse, or the button under it. Over a row of buttons that fastens, X removes its buttonholes and the buttons become decorative again.
 - The settings in the bar keep changing the trim put on last.
 - The pattern marks every button and eyelet, and gives the length of cord to cut (the runs through the rings, plus the bow, knots or cord lock).
 
 Trims follow the edits of the piece: a corner added on the edge, a cut, a mirror.
+
+### Buttons that fasten
+
+By default buttons are decorative: they show on the cloth and on the pattern, and a row on a sewn edge closes that seam like a zip. Turn on **Fastens** in the bar (Button or Buttons) to make buttons that really hold the cloth with a buttonhole:
+
+- **A row**: click the edge for the buttons, then the edge for the buttonholes (usually the other front). Each buttonhole sits in front of its button, 1.2 cm in from its edge, so the two edges overlap like a placket once buttoned.
+- **One button**: click where the button goes, then where its buttonhole goes, on another piece or further along the same one.
+- Press **Esc** (or right-click) instead of the second click to keep the buttons decorative. With Fastens on, clicking a decorative button lets you pick its buttonhole.
+
+In the simulation each button is pulled onto its buttonhole and held there firmly, with the buttonhole side on top. While the simulation plays, the cloth closes on its own.
+
+- **Click a button** (or its buttonhole) to undo it, click again to do it up. One click is one undo step and the simulation doesn't restart.
+- **O** over either edge of a row undoes all its buttons, or does them all up.
+- In 3D, a button that is done up sits on its buttonhole. When it's undone, it goes back to where it is sewn and the buttonhole shows as a slot.
+- The pattern marks a drill hole for each button and a line for each buttonhole, with its length (button width + 3 mm).
 
 ### Lacing
 
